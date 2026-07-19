@@ -1,26 +1,229 @@
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700;800;900&display=swap");
 @import "tailwindcss";
 
+/* ============================================================
+   Listicle Admin Tool — Design Tokens
+   ============================================================ */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* — Light Mode Tokens — */
+  --bg-color: #FFFFFF;
+  --fg-color: #111111;
+  --surface-color: #FFFFFF;
+  --surface-elevated-color: #F9F9F9;
+  --border-color: #E5E5E5;
+  --black-color: #111111;
+  --white-color: #FFFFFF;
+
+  --navy-color: #1C2A54;
+  --navy-light-color: #253568;
+  --navy-dark-color: #141e3d;
+  --cream-color: #F4ECE1;
+  --cream-dark-color: #e8ddd0;
+  --orange-color: #D96B27;
+  --orange-light-color: #e07d3e;
+  --orange-dark-color: #c05e1f;
+  --gray-color: #757575;
+  --gray-light-color: #9a9a9a;
+  --gray-lighter-color: #e5e5e5;
+
+  /* — Light Mode Status — */
+  --status-completed-color: #16a34a;
+  --status-completed-bg: #dcfce7;
+  --status-progress-color: #ca8a04;
+  --status-progress-bg: #fef9c3;
+  --status-failed-color: #dc2626;
+  --status-failed-bg: #fee2e2;
+  --status-pending-color: #757575;
+  --status-pending-bg: #f5f5f5;
+}
+
+.dark {
+  /* — Dark Mode Tokens (User Custom Palette) — */
+  --bg-color: #121212;             /* Fondo Principal */
+  --surface-color: #1E1E1E;        /* Fondo Secundario */
+  --surface-elevated-color: #242424; /* Fondo Elevado */
+  --border-color: #27272A;         /* Bordes estándar */
+  --fg-color: #F1F5F9;             /* Texto Principal */
+  --gray-color: #94A3B8;           /* Texto Secundario */
+  --gray-light-color: #64748B;     /* Texto Deshabilitado */
+  --gray-lighter-color: #27272A;   /* Bordes estándar mapping */
+  --black-color: #F1F5F9;          /* Maps text-black to text principal */
+  --white-color: #1E1E1E;          /* Maps bg-white to surface background */
+
+  --navy-color: #818CF8;           /* Acento Principal (Indigo) */
+  --navy-light-color: #a5b4fc;     /* Hover state */
+  --navy-dark-color: #4f46e5;
+  
+  --cream-color: #242424;          /* Dropdowns/menus background */
+  --cream-dark-color: #18181B;     /* Separadores sutiles */
+
+  --orange-color: #38BDF8;         /* Acento Alternativo (Azul hielo) */
+  --orange-light-color: #0EA5E9;   /* Hover state active */
+  --orange-dark-color: #0284c7;
+
+  /* — Dark Mode Status (User Custom Semantics) — */
+  --status-completed-color: #34D399; /* Éxito */
+  --status-completed-bg: rgba(52, 211, 153, 0.15);
+  --status-progress-color: #FBBF24;  /* Advertencia */
+  --status-progress-bg: rgba(251, 191, 36, 0.15);
+  --status-failed-color: #F87171;    /* Error */
+  --status-failed-bg: rgba(248, 113, 113, 0.15);
+  --status-pending-color: #64748B;
+  --status-pending-bg: rgba(100, 116, 139, 0.15);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* — Brand Colors — */
+  --color-navy: var(--navy-color);
+  --color-navy-light: var(--navy-light-color);
+  --color-navy-dark: var(--navy-dark-color);
+  --color-black: var(--black-color);
+  --color-cream: var(--cream-color);
+  --color-cream-dark: var(--cream-dark-color);
+  --color-orange: var(--orange-color);
+  --color-orange-light: var(--orange-light-color);
+  --color-orange-dark: var(--orange-dark-color);
+  --color-white: var(--white-color);
+  --color-gray: var(--gray-color);
+  --color-gray-light: var(--gray-light-color);
+  --color-gray-lighter: var(--gray-lighter-color);
+
+  /* — Semantic Colors — */
+  --color-background: var(--bg-color);
+  --color-foreground: var(--fg-color);
+  --color-surface: var(--surface-color);
+  --color-surface-elevated: var(--surface-elevated-color);
+  --color-border: var(--border-color);
+
+  /* — Status Colors — */
+  --color-status-completed: var(--status-completed-color);
+  --color-status-completed-bg: var(--status-completed-bg);
+  --color-status-progress: var(--status-progress-color);
+  --color-status-progress-bg: var(--status-progress-bg);
+  --color-status-failed: var(--status-failed-color);
+  --color-status-failed-bg: var(--status-failed-bg);
+  --color-status-pending: var(--status-pending-color);
+  --color-status-pending-bg: var(--status-pending-bg);
+
+  /* — Typography — */
+  --font-sans: "Onest", system-ui, -apple-system, sans-serif;
+
+  /* — Spacing — */
+  --spacing-page: 1.5rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+/* ============================================================
+   Global Styles
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body, header, footer, main, select, option, input, textarea, button, a, div, span, p, h1, h2, h3, h4, h5, h6 {
+  transition: background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), color 0.3s cubic-bezier(0.4, 0, 0.2, 1), fill 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  background: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================================
+   Animations
+   ============================================================ */
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.5s ease-out forwards;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
+
+/* Stagger children animations */
+.stagger-children > * {
+  opacity: 0;
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+.stagger-children > *:nth-child(1) { animation-delay: 0.05s; }
+.stagger-children > *:nth-child(2) { animation-delay: 0.10s; }
+.stagger-children > *:nth-child(3) { animation-delay: 0.15s; }
+.stagger-children > *:nth-child(4) { animation-delay: 0.20s; }
+.stagger-children > *:nth-child(5) { animation-delay: 0.25s; }
+.stagger-children > *:nth-child(6) { animation-delay: 0.30s; }
+.stagger-children > *:nth-child(7) { animation-delay: 0.35s; }
+.stagger-children > *:nth-child(8) { animation-delay: 0.40s; }
+.stagger-children > *:nth-child(9) { animation-delay: 0.45s; }
+.stagger-children > *:nth-child(10) { animation-delay: 0.50s; }
+
+/* ============================================================
+   Scrollbar Styling
+   ============================================================ */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-light);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray);
 }

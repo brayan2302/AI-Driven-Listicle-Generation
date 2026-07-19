@@ -1,0 +1,75 @@
+========================================================================
+             ELEVATE GROUP — LISTICLE ADMIN TOOL (RESUMEN)
+========================================================================
+
+DESCRIPCIÓN GENERAL:
+Listicle Admin es una aplicación web administrativa interna desarrollada en
+Next.js para Elevate Group. Su propósito principal es orquestar, gestionar
+y monitorear la generación automatizada de "listicles" pre-landing (páginas
+estáticas promocionales) a partir de archivos de investigación en formato
+JSON, sirviendo de puente con un pipeline de Inteligencia Artificial en n8n.
+
+------------------------------------------------------------------------
+1. CÓMO FUNCIONA (FLUJO DETALLADO):
+------------------------------------------------------------------------
+- Registro: El usuario ingresa el nombre de un producto, su URL oficial y
+  sube un archivo JSON con los datos de la investigación de marketing.
+- Disparo de Pipeline: La aplicación crea un registro en la base de datos
+  de Supabase (estado "Pending" -> "In-Progress") y envía los datos mediante
+  un webhook HTTP POST al motor de automatización externa (n8n).
+- Generación de IA: El flujo de n8n procesa la investigación, redacta la 
+  landing utilizando modelos de IA y genera un archivo HTML estático.
+- Callback de Retorno: n8n llama al endpoint `/api/callback` del proyecto.
+  Si la generación es exitosa, sube el HTML estático a Supabase Storage
+  (listicles-bucket) y actualiza el registro en la base de datos a "Completed".
+  Si falla, el estado se marca como "Failed".
+- Monitoreo en Tiempo Real: El Dashboard principal realiza un polling cada
+  8 segundos para actualizar los estados de los listicles activos.
+
+------------------------------------------------------------------------
+2. CARACTERÍSTICAS TÉCNICAS E INTERFAZ:
+------------------------------------------------------------------------
+- Interfaz 100% Responsiva: Diseño moderno, limpio y adaptable a móviles
+  (con menú hamburguesa funcional), tablets y computadoras de escritorio.
+- Sistema de Idiomas (i18n): Selector de idiomas en formato Dropdown
+  Premium en la barra de navegación que permite alternar entre Inglés
+  (por defecto) y Español con persistencia en localStorage.
+- Modo Oscuro Premium: Conmutador de luz/noche integrado con transiciones
+  CSS fluidas. Utiliza una paleta de colores personalizada (fondos en
+  #121212, #1E1E1E, #242424 y acentos en azul hielo #38BDF8 e índigo #818CF8).
+- Resaltador de Sintaxis (Syntax Highlighter): Incorpora PrismJS con tema
+  "OneDark" para previsualizar el código fuente HTML del listicle en una
+  ventana elegante con estilo de macOS.
+- Solución Definitiva de Caracteres Especiales (Doble Blindaje UTF-8):
+  La API convierte el string del HTML en un Buffer binario estricto de UTF-8
+  durante la subida, garantizando que tildes y símbolos especiales (★, ✓, ’, —)
+  nunca se distorsionen.
+
+------------------------------------------------------------------------
+3. ALCANCES (LO QUE SÍ HACE EL PROYECTO):
+------------------------------------------------------------------------
+- Administración de Listicles: Permite visualizar las estadísticas de los
+  listicles (Completados, En Progreso, Fallidos).
+- Proxy de Previsualización Seguro (/api/preview): Permite previsualizar e
+  incrustar el listicle en un iframe de manera segura, sin problemas de
+  CORS ni políticas de caché del navegador.
+- Descarga Directa: Permite descargar directamente el archivo HTML estático 
+  generado a tu ordenador a través del proxy forzando la descarga en cabeceras.
+- Eliminación en Cascada: Al eliminar un listicle, la app borra de forma 
+  permanente tanto el registro en la base de datos como el archivo físico
+  almacenado en Supabase Storage mediante credenciales seguras.
+
+------------------------------------------------------------------------
+4. LIMITACIONES (LO QUE NO HACE EL PROYECTO):
+------------------------------------------------------------------------
+- Generación Interna: No genera el contenido por sí mismo; depende en su 
+  totalidad del pipeline externo configurado en n8n.
+- Sin Autenticación de Usuarios: Al tratarse de una herramienta interna
+  para uso local o tras una VPN de la empresa, no posee inicio de sesión
+  ni control de roles.
+- Listicles Estáticos: La herramienta administra páginas de aterrizaje 
+  estáticas (.html), por lo que no maneja lógica interactiva compleja o 
+  formularios dinámicos dentro de las landings generadas.
+- Dependencia del Plan de Almacenamiento: El espacio para alojar listicles
+  está sujeto a las cuotas de almacenamiento configuradas en tu cuenta de
+  Supabase.
