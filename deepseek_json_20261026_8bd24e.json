@@ -1,0 +1,2774 @@
+{
+  "awarenessResearch": {
+    "productURL": "https://getwidestep.com/products/widestep-alora-boots",
+    "inferredProductName": "WideStep Alora Boots",
+    "inferredCategory": "Wide Boots",
+    "geography": "US and Netherlands",
+    "targetAudience": "Women 30+ with wide feet or bunions",
+    "marketSizeTAM": {
+      "estimatedPopulation": "10.6M - 24.4M US women 30+",
+      "dataSources": [
+        "Neilsberg ACS 2019–2023 5-year estimates",
+        "Cleveland Clinic",
+        "InformedHealth (NCBI)",
+        "CDC consortium"
+      ]
+    },
+    "summary": "The WideStep Alora Boots are wide-fit boots designed with a 40% wider toe box and orthopedic sole to alleviate foot pain and provide all-day comfort. The target market consists of US and European women aged 30 and above, many of whom experience bunions or general foot pain. The marketing messaging emphasizes the health benefits of proper footwear and the unique design features of the Alora Boots.",
+    "awarenessLevels": [
+      {
+        "stage": "Unaware",
+        "audienceMindset": "Do not connect foot pain to shoe width/toe box. They might experience discomfort but attribute it to long hours, age, or general fatigue.",
+        "percentageEstimate": 20,
+        "examplesOfSignals": [
+          "Complains about general foot fatigue after a long day.",
+          "Doesn't understand why their feet hurt in boots.",
+          "Accepts foot pain as a normal part of aging or wearing certain shoes."
+        ],
+        "marketingFocus": "Educate on the connection between narrow shoes and foot pain/bunions.",
+        "bridgingStrategy": "Highlight the problem they are experiencing and introduce the concept of shoe design as a solution."
+      },
+      {
+        "stage": "Problem-Aware",
+        "audienceMindset": "Complain boots are uncomfortable/tight but don’t know wide toe-box boots exist. They are actively seeking comfort but might not know the specific cause or solution.",
+        "percentageEstimate": 35,
+        "examplesOfSignals": [
+          "Searches for 'comfortable boots' or 'boots that don't hurt my feet'.",
+          "Discusses how their current boots pinch or cause bunion pain in online forums.",
+          "Expresses frustration with finding comfortable boots that fit well."
+        ],
+        "marketingFocus": "Acknowledge their pain points and introduce the idea that solutions exist.",
+        "bridgingStrategy": "Validate their experience of discomfort and present wide toe-box boots as a potential remedy."
+      },
+      {
+        "stage": "Solution-Aware",
+        "audienceMindset": "Know wide widths/wide toe box can help (seek “wide boots”, “bunion-friendly boots”). They are looking for specific features and benefits.",
+        "percentageEstimate": 25,
+        "examplesOfSignals": [
+          "Searches for 'wide toe box boots' or 'bunion-friendly boots'.",
+          "Compares different brands offering wide-width shoes.",
+          "Reads reviews about comfort and fit for wide feet."
+        ],
+        "marketingFocus": "Differentiate WideStep Alora from generic 'wide' boots and other solutions.",
+        "bridgingStrategy": "Explain the specific benefits of WideStep Alora's design (e.g., 40% wider toe box, orthopedic sole) compared to other wide-width options."
+      },
+      {
+        "stage": "Product-Aware",
+        "audienceMindset": "Compare brands (Naturalizer, Vionic, VIVAIA, Calla, Torrid). They are evaluating options and looking for the best fit for their needs.",
+        "percentageEstimate": 15,
+        "examplesOfSignals": [
+          "Compares features and prices of different wide-width boot brands.",
+          "Reads detailed product reviews and testimonials.",
+          "Asks for recommendations for specific brands of wide boots."
+        ],
+        "marketingFocus": "Highlight unique selling propositions and build trust.",
+        "bridgingStrategy": "Showcase specific features, social proof, and risk-reversal (e.g., 30-day returns) to encourage consideration over competitors."
+      },
+      {
+        "stage": "Most-Aware",
+        "audienceMindset": "Ready to buy specific brand/style; WideStep brand recognition likely small vs. legacy brands. They are close to making a purchase decision.",
+        "percentageEstimate": 5,
+        "examplesOfSignals": [
+          "Searches for 'buy WideStep Alora boots'.",
+          "Adds WideStep Alora to their cart.",
+          "Looks for discount codes or promotions for WideStep."
+        ],
+        "marketingFocus": "Reinforce value and facilitate purchase.",
+        "bridgingStrategy": "Provide clear calls to action, address any remaining concerns, and emphasize the ease of purchase and satisfaction guarantee."
+      }
+    ],
+    "dominantStage": "Problem-Aware",
+    "keyInsights": [
+      "WideStep Alora boots offer a 40% wider toe box, bunion room, and orthopedic support, addressing common foot pain issues.",
+      "The market for wide toe-box boots is driven by prevalent issues like bunions and general foot pain, especially among women aged 30 and above.",
+      "Competitors like Naturalizer, Vionic, VIVAIA, Torrid, and Calla Shoes offer various wide-width or bunion-friendly options, indicating an existing solution-aware and product-aware segment.",
+      "A significant portion of the target audience is problem-aware, experiencing discomfort from narrow boots but not necessarily knowing about specific solutions like wide toe-box boots.",
+      "WideStep's brand recognition is likely low compared to established brands, suggesting a smaller 'most-aware' segment for their specific product.",
+      "Marketing efforts should focus on educating consumers about the link between narrow boots and foot pain, and how wide toe-box boots provide relief and comfort."
+    ],
+    "messagingImplications": {
+      "toneOfVoice": "Empathetic, educational, authoritative, and solution-oriented.",
+      "headlineApproach": "Emphasize education about narrow toe boxes causing pain/bunions and how a wider toe box + support fixes it; demonstrate immediate relief and day-long comfort (work/standing). Lead with specific, credible, visual proof (e.g., 40% wider toe box, bunion room).",
+      "ctaDirection": "Encourage fit education (size/fit guides), testimonials from similar avatars (women on 8–12 hour shifts), and comparison checklists vs. narrow boots or basic wide-widths. Include risk-reversal (30-day returns).",
+      "examplesOfEffectiveHooks": [
+        "Tired of aching, cramped feet? Your narrow boots might be the problem.",
+        "Finally, boots that don't squeeze or pinch: discover the comfort of WideStep Alora.",
+        "Say goodbye to bunion pain with our 40% wider toe box design.",
+        "Experience all-day comfort with orthopedic support designed for natural alignment."
+      ]
+    },
+    "recommendations": {
+      "shortTerm": "Focus on educational content targeting problem-aware and solution-aware audiences, explaining how narrow boots cause pain and how WideStep Alora provides a superior solution. Utilize visual proof and testimonials to demonstrate immediate relief and comfort. Leverage risk-reversal strategies like 30-day returns to encourage trials. Target online communities discussing foot pain and bunions.",
+      "longTerm": "Continue to build brand recognition through consistent messaging that highlights the unique benefits of WideStep Alora and educates the market on the importance of proper foot health and footwear. Explore partnerships with podiatrists or foot health experts to gain authority and trust. Expand product lines to cater to diverse needs within the wide-width footwear market."
+    },
+    "angleIdeas": [
+      {
+        "title": "Prove-It: The 40% Wider Toe Box Challenge",
+        "hook": "Most ‘wide’ boots still pinch. See how a real 40% wider toe box feels in your first hour—risk free.",
+        "educationalBridge": "Explain tapered toe-box issues and how naturally splayed toes reduce pressure. Show measured toe-box widths vs. typical ‘wide’ lasts.",
+        "candidateAvatars": [
+          "Office professionals 30–55",
+          "Nurses/teachers on feet",
+          "Bunion-prone walkers"
+        ],
+        "complianceNotes": "Avoid medical claims (no ‘cure’). Frame as comfort and pressure-distribution education; cite competitor pages without disparagement.",
+        "supportingClaims": [
+          "\"40% Wider Toe Box\" and posture support claims on seed product",
+          "Naturalizer, Vionic, Trotters show wide widths but rarely quantify toe box measurements"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.naturalizer.com/product/womens-flexy-flat-3015874",
+          "https://www.vionicshoes.com/orinda-square-toe-ballet-flat.html",
+          "https://www.trotters.com/flats"
+        ]
+      },
+      {
+        "title": "Bunion-Friendly Without the Frump",
+        "hook": "Dress-code approved boots that actually leave room for your bunions—without stretching or pain.",
+        "educationalBridge": "Highlight forefoot geometry, why room at the first met head matters, and show stylish colorways/workwear outfits.",
+        "candidateAvatars": [
+          "Women 35–65 in corporate/service roles",
+          "Event-goers seeking dressy boots"
+        ],
+        "complianceNotes": "Use ‘bunion-friendly’ or ‘accommodates bunions’—no treatment/medical efficacy claims.",
+        "supportingClaims": [
+          "Seed’s wider design narrative",
+          "VIVAIA’s ‘bunion & wide feet friendly’ category",
+          "Orthofeet’s ‘wide toe box & extra depth’ positioning"
+        ],
+        "sources": [
+          "https://getwidestep.com/pages/about-us",
+          "https://www.vivaia.com/category/wide-feet-friendly-c_890.html",
+          "https://www.orthofeet.com/collections/mary-jane-for-women"
+        ]
+      },
+      {
+        "title": "Orthotic-Level Support… In a Boot",
+        "hook": "All-day alignment support without clunky sneakers—yes, in a chic boot.",
+        "educationalBridge": "Teach arch geometry, heel-to-toe alignment, and compare insoles/footbeds. Invite users to try risk-free for 30 days.",
+        "candidateAvatars": [
+          "Plantar-fasciitis-aware shoppers",
+          "Women returning to office"
+        ],
+        "complianceNotes": "Avoid disease claims; use ‘supports natural alignment’ and ‘helps reduce pressure’.",
+        "supportingClaims": [
+          "Seed page ‘supports healthy posture’",
+          "Vionic’s APMA acceptance/orthotic insole positioning"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.vionicshoes.com/orinda-square-toe-ballet-flat.html",
+          "https://www.vionicshoes.com/women/flats.html"
+        ]
+      }
+    ],
+    "sources": [
+      "https://getwidestep.com/products/widestep-alora-boots",
+      "https://getwidestep.com/policies/refund-policy",
+      "https://www.naturalizer.com/product/womens-flexy-flat-3015874",
+      "https://www.vionicshoes.com/willa-2-0-slip-on-flat.html",
+      "https://www.vivaia.com/promotion/aria5-for-wide-feet-6132.html",
+      "https://www.torrid.com/product/mesh-ballet-flat-ww/43600389-00133.html",
+      "https://callashoes.com/collections/flats",
+      "https://www.neilsberg.com/insights/united-states-population-by-age/",
+      "https://stacks.cdc.gov/view/cdc/77860",
+      "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus",
+      "https://www.ncbi.nlm.nih.gov/books/NBK513134/",
+      "https://www.reddit.com/r/bunions/comments/1htvhnf/ladies_do_these_style_flats_still_hurt_you/"
+    ],
+    "moduleVersion": "1.0"
+  },
+  "competitorResearch": {
+    "productURL": "https://getwidestep.com/products/widestep-alora-boots",
+    "inferredProductName": "WideStep Alora Wide Boot",
+    "competitors": [
+      {
+        "name": "Naturalizer",
+        "website": "https://www.naturalizer.com",
+        "primaryProduct": "Women’s boots in inclusive sizes/widths",
+        "targetDemo": "Predominantly women 35–65+; comfort-forward professionals; style-conscious seeking inclusive sizes/widths.",
+        "acquisitionFunnels": [
+          "Email capture + loyalty (Insider) with free shipping/returns",
+          "SEO (boots, wide widths, sale pages)",
+          "Paid search (brand + category)",
+          "Retail partnerships/marketplaces",
+          "Social content (Instagram)"
+        ],
+        "coreMessaging": [
+          {
+            "claim": "Inclusive sizes/widths up to 12XW",
+            "angle": "Access/fit for hard-to-find sizes",
+            "frequency": "High"
+          },
+          {
+            "claim": "Comfort technology + all-day wear",
+            "angle": "Functional comfort without sacrificing style",
+            "frequency": "High"
+          },
+          {
+            "claim": "Free shipping $99+; Insiders get free on every order",
+            "angle": "Frictionless purchase + loyalty",
+            "frequency": "Medium"
+          }
+        ],
+        "hooksAndAngles": [
+          "The Beautiful Fit since 1927",
+          "Boots in Narrow/Medium/Wide",
+          "Insiders: free shipping, returns, birthday gift"
+        ],
+        "pricingModel": "List ~$89–$140 for boots; frequent promos. Standard shipping $8; free $99+; returns free via Happy Returns (30 days).",
+        "customerFeedback": {
+          "positive": [
+            {
+              "comment": "True-to-size with multiple widths improves fit.",
+              "frequency": "Common"
+            },
+            {
+              "comment": "Comfort technology and padded collar praised for daily wear.",
+              "frequency": "Common"
+            }
+          ],
+          "negative": [
+            {
+              "comment": "Some styles run out of popular sizes/colors quickly.",
+              "frequency": "Occasional"
+            },
+            {
+              "comment": "Selective BOGO and sale exclusions create promo confusion.",
+              "frequency": "Occasional"
+            }
+          ]
+        },
+        "visualDirection": "Clean retail/ecommerce, lifestyle product grids; informative copy with filters for widths.",
+        "estimatedRevenue": "Similarweb lists Annual Revenue $75M–$100M (site-level).",
+        "uniqueSellingPoints": [
+          "Broadest mainstream width coverage (N/M/W, up to XW on many)",
+          "Established comfort ‘Beautiful Fit’ positioning",
+          "Insider loyalty with shipping/returns perks"
+        ],
+        "sources": [
+          "https://www.naturalizer.com/browse/shoes/womens/boots",
+          "https://www.naturalizer.com/product/womens-flexy-boot",
+          "https://www.naturalizer.com/help/returns-and-exchanges",
+          "https://www.naturalizer.com/help/shipping",
+          "https://www.naturalizer.com/rewards",
+          "https://www.similarweb.com/website/naturalizer.com/"
+        ]
+      },
+      {
+        "name": "Vionic",
+        "website": "https://www.vionicshoes.com",
+        "primaryProduct": "Orthotic boots with built-in arch support",
+        "targetDemo": "Women 35–65+ seeking orthotic-level support and pain mitigation in stylish boots; plantar fasciitis/bunion-aware shoppers.",
+        "acquisitionFunnels": [
+          "SEO around ‘arch support boots’, ‘APMA accepted’",
+          "Paid search + Shopping (high AOV categories)",
+          "Email rewards (Vionic Rewards) + free shipping threshold",
+          "Retail channels (Nordstrom/Macy’s) for reach",
+          "Social (Instagram)"
+        ],
+        "coreMessaging": [
+          {
+            "claim": "Built-in orthotics / Vio-Motion Technology",
+            "angle": "Health-backed comfort & alignment",
+            "frequency": "High"
+          },
+          {
+            "claim": "APMA Seal of Acceptance (select styles)",
+            "angle": "Third-party validation",
+            "frequency": "Medium"
+          },
+          {
+            "claim": "Wide widths available (N/M/W)",
+            "angle": "Inclusive fit with support",
+            "frequency": "High"
+          }
+        ],
+        "hooksAndAngles": [
+          "Wearable well-being for your feet",
+          "APMA accepted support",
+          "Wide widths in key boots"
+        ],
+        "pricingModel": "Premium; boots at ~$150–$190 list; free economy shipping at $100+; free returns via Happy Returns, $9.95 fee to mail (30 days).",
+        "customerFeedback": {
+          "positive": [
+            {
+              "comment": "Noticeable arch support and alignment relief (within a break-in window).",
+              "frequency": "Common"
+            },
+            {
+              "comment": "Multiple widths help manage toe pressure/bunions.",
+              "frequency": "Common"
+            }
+          ],
+          "negative": [
+            {
+              "comment": "Premium prices vs. mass-market boots.",
+              "frequency": "Occasional"
+            },
+            {
+              "comment": "Some styles run narrow; toe box comfort varies by last.",
+              "frequency": "Occasional"
+            }
+          ]
+        },
+        "visualDirection": "Clinical-meets-lifestyle: product-first imagery with technology callouts and fit/size filters.",
+        "estimatedRevenue": "Similarweb indicates Annual Revenue ~$10M–$15M (site-level).",
+        "uniqueSellingPoints": [
+          "Orthotic, APMA-accepted constructions in boots",
+          "Tri-width offering (N/M/W) including sizes up to 13 M",
+          "Two-insole system for custom fit"
+        ],
+        "sources": [
+          "https://www.vionicshoes.com/women/boots.html",
+          "https://www.vionicshoes.com/women/wide-widths.html",
+          "https://www.vionicshoes.com/returns-and-exchanges",
+          "https://www.vionicshoes.com/shipping-info",
+          "https://www.similarweb.com/website/vionicshoes.com/"
+        ]
+      },
+      {
+        "name": "Clarks",
+        "website": "https://www.clarks.com",
+        "primaryProduct": "Women’s boots with wide widths available across styles",
+        "targetDemo": "Women 30–65 seeking trusted comfort brand with wide options.",
+        "acquisitionFunnels": [
+          "SEO for boots & wide widths",
+          "Email offers",
+          "Retail presence"
+        ],
+        "coreMessaging": [
+          {
+            "claim": "Women’s Wide Widths: sizing you can count on",
+            "angle": "Fit assurance",
+            "frequency": "Medium"
+          }
+        ],
+        "hooksAndAngles": [
+          "Broad assortment with ‘wide fit available’ callouts"
+        ],
+        "pricingModel": "Budget-to-Mid: many boots $89–$150; frequent in-cart promos.",
+        "customerFeedback": {
+          "positive": [
+            {
+              "comment": "Comfortable basics and work-ready boots.",
+              "frequency": "Common"
+            }
+          ],
+          "negative": [
+            {
+              "comment": "Inconsistent explicit W availability per SKU.",
+              "frequency": "Occasional"
+            }
+          ]
+        },
+        "visualDirection": "Global retail brand design; multiple collections.",
+        "estimatedRevenue": "Large global brand; site traffic 5M+ (category pages).",
+        "uniqueSellingPoints": [
+          "Mainstream coverage of wide widths across categories"
+        ],
+        "sources": [
+          "https://www.clarks.com/en-us/all-womens-styles/womens-wide-fit-shoes/w_widefit_us-c",
+          "https://www.clarks.com/en-us/all-womens-styles/womens-shoes/womens-boots/w_boots_us-c",
+          "https://www.clarks.com/en-us/all-womens-styles/womens-shoes/womens-flats-loafers/w_flatsandloafers_us-c"
+        ]
+      }
+    ],
+    "keyInsights": [
+      "Most competitors emphasize ‘wide’ but under-specify toe-box geometry; this creates fit risk and return friction.",
+      "Returns are a battleground: free returns via Happy Returns (Naturalizer, Vionic) vs. refund fees that increase friction.",
+      "Orthotic narratives (APMA/support/alignment) lift perceived value and justify premium pricing (Vionic) while wide-only claims sit mid-tier.",
+      "Premium style has demand but often lacks explicit wide sizing (Birdies) or commands high prices (Margaux)."
+    ],
+    "sources": [
+      "https://getwidestep.com/products/widestep-alora-boots",
+      "https://getwidestep.com/",
+      "https://getwidestep.com/pages/about-us",
+      "https://getwidestep.com/policies/shipping-policy",
+      "https://getwidestep.com/policies/refund-policy",
+      "https://www.naturalizer.com/browse/shoes/womens/boots",
+      "https://www.vionicshoes.com/women/boots.html",
+      "https://www.clarks.com/en-us/all-womens-styles/womens-wide-fit-shoes/w_widefit_us-c"
+    ],
+    "summary": "WideStep Alora positions as a true wide-width boot solving pain from narrow toe boxes with an explicit 40% wider design and orthopedic support. In the US, competition splits between legacy comfort brands (Naturalizer, Clarks), orthotic/medical-leaning brands (Vionic), and style-led DTCs. Pricing clusters into Budget ($20–$60, often retailers), Mid ($60–$120, most comfort brands), and Premium ($120–$300+ led by Vionic). Dominant claims center on wide/wider toe boxes, arch support, all-day comfort, and hassle-free returns.",
+    "aiReasoningSummary": "I grounded the seed brand from its product page and site policies (40% wider toe box, 30-day risk-free, free worldwide shipping). I mapped direct US competitors using brand collection/product pages confirming wide widths and validated positioning via returns/shipping and width filters. Similarweb public pages informed traffic scale, top channels, and demographics (female 80–90% with 55–64 skew for many comfort brands). Policies (Happy Returns, refund fees) and pricing shaped pricing tiers and angle opportunities.",
+    "inferredCategory": "Women’s wide-width comfort boots",
+    "inferredPositioning": {
+      "mainBenefit": "Relieves foot pain and cramped toes with a 40% wider toe box and orthopedic support to promote natural alignment.",
+      "toneOfVoice": "Problem/solution-driven, assertive, empathetic, and motivational (mission-led).",
+      "priceLevel": "Mid"
+    },
+    "geography": "US",
+    "targetAudience": "Women 30+ with wide feet or bunions; professionals on their feet (nurses, teachers), women seeking stylish boots that actually fit wider forefoots without pain.",
+    "researchDepth": "broad",
+    "marketSummary": {
+      "totalCompetitorsFound": 8,
+      "dominantMessagingPatterns": [
+        "Wide or wider toe boxes / explicit wide widths",
+        "All-day comfort with cushioning/arch support",
+        "Risk-free trials (30-day returns, free returns/exchanges)",
+        "Inclusive sizing/widths as a differentiator"
+      ],
+      "crossCompetitorMatrix": [
+        {
+          "competitor": "Naturalizer",
+          "positioning": "Mainstream comfort with inclusive widths",
+          "keyClaims": [
+            "Beautiful Fit",
+            "N/M/W/XW",
+            "Comfort technology"
+          ],
+          "pricingTier": "Mid",
+          "funnelType": "Email loyalty + SEO + retail"
+        },
+        {
+          "competitor": "Vionic",
+          "positioning": "Orthotic/APMA comfort in stylish boots",
+          "keyClaims": [
+            "Vio-Motion arch support",
+            "APMA",
+            "N/M/W widths"
+          ],
+          "pricingTier": "Premium",
+          "funnelType": "SEO + Paid + Rewards"
+        },
+        {
+          "competitor": "Clarks",
+          "positioning": "Trusted comfort boots with wide options",
+          "keyClaims": [
+            "Wide fit available",
+            "Cushioned comfort"
+          ],
+          "pricingTier": "Mid",
+          "funnelType": "SEO + retail"
+        }
+      ],
+      "pricingLandscape": "Budget: ~$20–$60 (sale/retail) • Mid: ~$60–$120 (Naturalizer, Clarks) • Premium: >$120 (Vionic ~$150–$190). Seed WideStep appears Mid based on competitive positioning and aggressive promos (50% off, BOGO).",
+      "marketThemes": [
+        "True width/fit clarity is a purchase barrier; brands lean on ‘wide’ but rarely quantify toe box width.",
+        "Orthotic narratives (APMA, arch support) increasingly used in boots, led by Vionic.",
+        "Loyalty and returns are key conversion levers (free returns/exchanges, Happy Returns).",
+        "Price anchoring via MSP + frequent promos (BOGO, sitewide %) is common in mid-tier comfort brands."
+      ],
+      "competitiveGaps": [
+        "Few brands publish numerical toe-box widths; shoppers guess fit.",
+        "Ultra-wide (EEE/4E) availability in boots is rare beyond Orthofeet; fashion-forward silhouettes in true EE/EEE largely missing.",
+        "Limited medically cautious yet style-forward messaging for bunion/neuroma relief without disease claims.",
+        "Sparse transparent comparisons vs ‘wide’ competitors that simply scale lasts without forefoot geometry change."
+      ],
+      "positioningOpportunities": [
+        "Publish measured toe-box width (mm) by size and compare to ‘narrow-last wides’.",
+        "Own the ‘Bunion-Friendly, Boardroom-Ready’ segment: true wide toe box in polished silhouettes.",
+        "Guarantee-led funnel: 30–45 day wear test with truly free returns/exchanges (no fees).",
+        "Educational hub on forefoot anatomy; cite third-party podiatry content without making disease treatment claims.",
+        "Bundle/value engineering: multi-pair or insoles bundle outperforming BOGO confusion; emphasize consistent savings."
+      ]
+    },
+    "recommendations": {
+      "shortTerm": "Lead with quantified toe-box width (+40%) and a clear 30-day wear test with truly free returns. Build comparison landing pages that explain scaled-last ‘wide’ vs. true wide geometry, with size/fit quiz and bunion-friendly visuals.",
+      "longTerm": "Develop a width transparency standard (publish toe-box and ball girth by size), expand into ultra-wide (EE/EEE) polished boots, and create an educational hub with podiatry-aligned content (non-medical) to own ‘wide comfort science’ in boots."
+    },
+    "angleIdeas": [
+      {
+        "title": "Prove-It: The 40% Wider Toe Box Challenge",
+        "hook": "Most ‘wide’ boots still pinch. See how a real 40% wider toe box feels in your first hour—risk free.",
+        "educationalBridge": "Explain tapered toe-box issues and how naturally splayed toes reduce pressure. Show measured toe-box widths vs. typical ‘wide’ lasts.",
+        "candidateAvatars": [
+          "Office professionals 30–55",
+          "Nurses/teachers on feet",
+          "Bunion-prone walkers"
+        ],
+        "complianceNotes": "Avoid medical claims (no ‘cure’). Frame as comfort and pressure-distribution education; cite competitor pages without disparagement.",
+        "supportingClaims": [
+          "\"40% Wider Toe Box\" and posture support claims on seed product",
+          "Naturalizer, Vionic, Clarks show wide widths but rarely quantify toe box measurements"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.naturalizer.com/product/womens-flexy-boot",
+          "https://www.vionicshoes.com/women/boots.html",
+          "https://www.clarks.com/en-us/all-womens-styles/womens-wide-fit-shoes/w_widefit_us-c"
+        ]
+      },
+      {
+        "title": "Bunion-Friendly Without the Frump",
+        "hook": "Dress-code approved boots that actually leave room for your bunions—without stretching or pain.",
+        "educationalBridge": "Highlight forefoot geometry, why room at the first met head matters, and show stylish colorways/workwear outfits.",
+        "candidateAvatars": [
+          "Women 35–65 in corporate/service roles",
+          "Event-goers seeking dressy boots"
+        ],
+        "complianceNotes": "Use ‘bunion-friendly’ or ‘accommodates bunions’—no treatment/medical efficacy claims.",
+        "supportingClaims": [
+          "Seed’s wider design narrative",
+          "Vionic’s wide width positioning"
+        ],
+        "sources": [
+          "https://getwidestep.com/pages/about-us",
+          "https://www.vionicshoes.com/women/wide-widths.html"
+        ]
+      },
+      {
+        "title": "Orthotic-Level Support… In a Boot",
+        "hook": "All-day alignment support without clunky sneakers—yes, in a chic boot.",
+        "educationalBridge": "Teach arch geometry, heel-to-toe alignment, and compare insoles/footbeds. Invite users to try risk-free for 30 days.",
+        "candidateAvatars": [
+          "Plantar-fasciitis-aware shoppers",
+          "Women returning to office"
+        ],
+        "complianceNotes": "Avoid disease claims; use ‘supports natural alignment’ and ‘helps reduce pressure’.",
+        "supportingClaims": [
+          "Seed page ‘supports healthy posture’",
+          "Vionic’s APMA acceptance/orthotic insole positioning"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.vionicshoes.com/women/boots.html"
+        ]
+      },
+      {
+        "title": "Try-Me: 30-Day Wear-Test Guarantee",
+        "hook": "Wear to work, errands, and weekends. Not blown away? Free return—no hassle.",
+        "educationalBridge": "Outline exactly how to test: standing hours, power-walk, desk-to-dinner. Publish a printable checklist.",
+        "candidateAvatars": [
+          "Risk-averse first-time buyers",
+          "Women disappointed by ‘fake wides’"
+        ],
+        "complianceNotes": "Ensure returns are indeed free (match policy); do not imply medical outcomes.",
+        "supportingClaims": [
+          "Seed brand: ‘Try Them Risk-Free For 30 Days’ + ‘Free returns’",
+          "Competitor baselines: Naturalizer/Vionic 30-day windows via Happy Returns"
+        ],
+        "sources": [
+          "https://getwidestep.com/",
+          "https://getwidestep.com/policies/refund-policy",
+          "https://www.naturalizer.com/help/returns-and-exchanges",
+          "https://www.vionicshoes.com/returns-and-exchanges"
+        ]
+      },
+      {
+        "title": "‘Wide’ Isn’t Wide Enough",
+        "hook": "85% of so‑called wide shoes just scale narrow lasts—leaving toes cramped.",
+        "educationalBridge": "Explain scaled lasts vs. true forefoot re-shaping. Show diagrams; invite shoppers to compare at home.",
+        "candidateAvatars": [
+          "Women with wide toe splay/bunions",
+          "Shoppers burned by wide claims"
+        ],
+        "complianceNotes": "Use brand’s own claim responsibly; avoid naming/shaming competitors; present as industry insight.",
+        "supportingClaims": [
+          "Seed homepage stats: 85% of ‘wide’ just scale narrow designs",
+          "Competitors list wide filters but don’t quantify toe box"
+        ],
+        "sources": [
+          "https://getwidestep.com/",
+          "https://www.naturalizer.com/browse/shoes/womens/boots",
+          "https://www.vionicshoes.com/women/boots.html"
+        ]
+      },
+      {
+        "title": "Workday Warriors (Nurses, Teachers, Retail)",
+        "hook": "Stand 8–12 hours without the pinch—boots built for wide forefoots and shock absorption.",
+        "educationalBridge": "Detail cushioning, shock-absorbing soles, and wider toe room; include outfit inspiration.",
+        "candidateAvatars": [
+          "Nurses/healthcare",
+          "Teachers",
+          "Retail/hospitality"
+        ],
+        "complianceNotes": "Avoid therapeutic claims; frame as comfort and ergonomic design.",
+        "supportingClaims": [
+          "Seed FAQ: cushioned insoles, arch support, shock-absorbing soles; suitable for wide/extra-wide feet",
+          "Vionic alignment and arch support narratives"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.vionicshoes.com/women/boots.html"
+        ]
+      }
+    ],
+    "moduleVersion": "2026-03-12"
+  },
+  "psychographicResearch": {
+    "productURL": "https://getwidestep.com/products/widestep-alora-boots",
+    "inferredProductName": "WideStep Alora Comfort Boot",
+    "summary": "US women 30+ with wide feet or bunions feel ignored by fashion-first boots that use narrow toe boxes, causing pain, blisters, and shame about ‘ugly orthopedic’ options. They want foot-shaped, wide toe box boots that look polished enough for work yet deliver instant pressure relief and reliable support for 8–12 hour days. Their belief system prioritizes health, mobility, and self-respect over suffering for style, and they distrust inconsistent sizing and ‘wide’ labels that aren’t truly wide. The winning promise is functional elegance: roomy toe boxes validated by medical guidance and real reviews, plus risk-free try-ons and simple returns.",
+    "audienceIdentity": {
+      "worldview": "Comfort and health are non-negotiable; fashion should fit the body, not the other way around. Brands that ignore width diversity feel out of touch and even harmful (narrow toe trends perceived as anti-woman/anti-health).",
+      "coreBeliefs": "Pain is not the price of professionalism. Proper fit (wide toe box + support) equals dignity, productivity, and long-term foot health.",
+      "attitudes": [
+        "Skeptical of brand claims about ‘wide’ and of influencer hype (Rothy’s often called narrow/no support)",
+        "Pragmatic problem-solvers (size up, stretchers, insoles) but exhausted by returns and inconsistency",
+        "Desire work-appropriate style without ‘orthopedic’ look shame"
+      ],
+      "values": [
+        "health & mobility",
+        "reliability over trends",
+        "value-for-money",
+        "authentic reviews & expert guidance",
+        "time saved (easy returns)"
+      ],
+      "selfDefinition": "Busy caregiver/professional who refuses to ‘suffer for fashion’; seeks smart, evidence-based comfort that still looks polished."
+    },
+    "hopesAndDreams": {
+      "desires": [
+        "All-day comfort at work and commuting without toe pinch or heel pain",
+        "Shoes that look refined, not ‘medical’—day-to-night versatility",
+        "Reliable, predictable sizing/fit experience and low-friction returns"
+      ],
+      "transformationsSought": [
+        "From crammed, numb toes to natural toe spread and relief within hours",
+        "From dreading standing/walking to confident movement and posture support",
+        "From ‘orthopedic shame’ to pride in elegant, foot-healthy boots"
+      ],
+      "emotionalNeeds": [
+        "relief",
+        "validation (I’m not ‘weird-footed’)",
+        "confidence at work/events",
+        "control over health & pain"
+      ]
+    },
+    "fearsAndPainPoints": [
+      {
+        "pain": "Toe box pinching causing pain, blisters, numbness (esp. in pointed or narrow boots)",
+        "frequency": "High"
+      },
+      {
+        "pain": "Bunion aggravation from tapered/narrow toe boxes",
+        "frequency": "High"
+      },
+      {
+        "pain": "Lack of arch support in boots leading to foot/knee/back fatigue",
+        "frequency": "High"
+      },
+      {
+        "pain": "‘Wide’ options not truly wide or only in limited/ugly styles",
+        "frequency": "High"
+      },
+      {
+        "pain": "Sizing inconsistency across brands causing costly/time-consuming returns",
+        "frequency": "High"
+      },
+      {
+        "pain": "Sizing up makes heel slip while toes still cramped",
+        "frequency": "Medium"
+      },
+      {
+        "pain": "Return hassles and shipping friction for shoes tried online",
+        "frequency": "Medium"
+      },
+      {
+        "pain": "Stigma of ‘orthopedic’ aesthetics; fear boots look frumpy",
+        "frequency": "Medium"
+      }
+    ],
+    "victoriesAndFailures": {
+      "pastAttempts": [
+        {
+          "attempt": "Sizing up half/full size in narrow boots (e.g., pointed styles)",
+          "result": "Failure",
+          "insight": "Heel slips or arch gaps while toe box still pinches"
+        },
+        {
+          "attempt": "Using shoe stretchers/heat to widen forefoot",
+          "result": "Success",
+          "insight": "Can help soft leather but often insufficient for bunion area or canvas/knit"
+        },
+        {
+          "attempt": "Gel toe sleeves/bunion pads inside narrow boots",
+          "result": "Success",
+          "insight": "Reduces rubbing but doesn’t fix structural squeeze"
+        },
+        {
+          "attempt": "Orthotic insoles in boots (Vionic/ABEO/others)",
+          "result": "Success",
+          "insight": "Built-in arch + spacious toe box relieves pressure"
+        },
+        {
+          "attempt": "Switching to brands marketed as wide/bunion-friendly (Naturalizer/Vionic/Clarks)",
+          "result": "Success",
+          "insight": "Some models still too narrow in toe box or inconsistent; others work well all day"
+        }
+      ]
+    },
+    "perceivedExternalBarriers": [
+      "Limited in-store wide options; most inventory in standard B width",
+      "Inventory/sku costs keep brands from offering multiple widths per size",
+      "Inconsistent sizing between brands; low fit confidence online",
+      "High online footwear return rates due to fit (≈19%+) and hassle",
+      "Fashion-first, tapered toe trends ignore foot shape and bunion needs",
+      "Disappearance of specialty wide-width retailers reduces access"
+    ],
+    "prejudicesAndBiases": [
+      "‘Orthopedic’ = ugly; desire for chic looks that hide comfort tech",
+      "Natural leather/soft knit > stiff synthetics for bunion areas (less rubbing)",
+      "Skepticism toward influencer-recommended boots",
+      "‘Wide’ labels often not truly wide—demand proof (size charts, reviews)",
+      "Comfort over fashion post-30; won’t endure pain for trends"
+    ],
+    "coreBeliefsAboutLife": "I deserve shoes that respect my body. Real comfort supports who I am—a capable, caring professional and woman—without compromising how I look.",
+    "existingSolutions": {
+      "solutionsUsed": [
+        "Naturalizer",
+        "Vionic",
+        "Clarks",
+        "Born",
+        "ABEO",
+        "Sam Edelman",
+        "Duckfeet",
+        "SAS",
+        "Munro"
+      ],
+      "likes": [
+        "Spacious/round or square toe boxes (less bunion pressure)",
+        "Built-in arch support/cushioning for standing days",
+        "Reliable retailer returns (Zappos, Nordstrom)"
+      ],
+      "dislikes": [
+        "‘Wide’ not truly wide; toe box still narrow",
+        "No support in many boots (foot fatigue)",
+        "Inconsistent sizing; size-up tradeoffs (heel slip)"
+      ],
+      "horrorStories": [
+        "‘Too narrow even in wide; pinches bunion; back they go’"
+      ],
+      "effectivenessBelief": "A genuinely wide toe box plus supportive insole is the winning combo; tapered toes or flimsy boots fail regardless of ‘comfort’ marketing."
+    },
+    "curiosityAngle": {
+      "historicalSolutions": [
+        "Foot-shaped lasts and bespoke cobbling respected natural toe splay",
+        "Minimal/barefoot footwear research shows foot muscle strengthening and natural movement benefits",
+        "Sizing systems historically included widths, but practice narrowed over time"
+      ],
+      "suppressionNarratives": [
+        "Women’s B width as ‘standard’ sidelines real width diversity",
+        "Single-width production + SKU economics crowded out inclusive widths",
+        "Toe-box shapes of many shoes don’t match foot anatomy"
+      ],
+      "rediscoveryOpportunities": [
+        "‘Foot-shaped’ boots that keep elegance but restore natural toe spread",
+        "Offer multiple widths per size (at least 3) to match population variance",
+        "Educate on home width measurement, bunion-friendly features, and return-risk reduction"
+      ]
+    },
+    "corruptionAngle": {
+      "perceivedForces": [
+        "Fashion trend cycles (pointed/narrow toes)",
+        "Retailer SKU/assortment economics",
+        "Standardization on B width"
+      ],
+      "lossNarrative": "As footwear scaled, toe boxes narrowed and widths disappeared from shelves; women with wider forefeet were told to size up or suffer—eroding mobility and confidence.",
+      "emotionalTrigger": "Righteous frustration: ‘Nobody cares about wide feet’ and ‘Why do brands label wide that isn’t?’"
+    },
+    "emotionalArchetypes": {
+      "dominantArchetypes": [
+        "Caregiver",
+        "Everywoman",
+        "Sage",
+        "Rebel",
+        "Seeker"
+      ],
+      "recurringEmotions": [
+        "frustration → relief",
+        "skepticism → trust",
+        "shame → pride",
+        "fatigue → empowerment"
+      ],
+      "languagePatterns": [
+        "‘duck feet’ / ‘pizza feet’",
+        "‘toe box’",
+        "‘pinch’",
+        "‘blister’",
+        "‘bunion room’",
+        "‘true wide’",
+        "‘stand all day’",
+        "‘12-hour shift’",
+        "‘work shoes’",
+        "‘not orthopedic looking’",
+        "‘polished’"
+      ]
+    },
+    "synthesis": {
+      "dominantDrivers": [
+        "Immediate pressure relief at forefoot (room for bunions/toe splay)",
+        "Sustained support (arch/cushion) for long days",
+        "Work-appropriate style without ‘orthopedic’ stigma",
+        "Predictable fit + low-friction trial/returns"
+      ],
+      "beliefClusters": [
+        "Medical alignment: wide toe box + low heel + support = healthy choice",
+        "Fit justice: single B width is exclusionary; widths should be standard",
+        "Proof-first: trust retailer reviews, APMA/AOFAS guidance over ads"
+      ],
+      "narrativeThemes": [
+        "curiosity (forgotten foot-shaped design)",
+        "corruption (fashion/retail norms)",
+        "barrier (inventory/returns)",
+        "rebirth (comfortable elegance)"
+      ],
+      "commonMetaphors": [
+        "white whale (finding true wides)",
+        "duck/pizza feet",
+        "breathing room for toes",
+        "foot prison vs freedom"
+      ],
+      "messagingOpportunities": [
+        "Lead with measured width claim (e.g., ‘40% wider toe box’) and bunion-room visuals",
+        "Show style gallery (office to weekend) to counter ‘orthopedic’ bias",
+        "Publish size/width fit guide + printable tracing; emphasize 30-day free returns",
+        "Back claims with Cleveland Clinic/AOFAS quotes and review snippets"
+      ],
+      "messagingCautions": [
+        "Avoid medical cure claims (do not say ‘heal bunions’); focus on pressure relief/alignment support",
+        "Don’t overpromise universal fit; acknowledge variability and offer guidance/returns",
+        "Be careful citing ‘customer-reported’ outcomes; reference authoritative sources for health claims"
+      ]
+    },
+    "keyInsights": [
+      "More than one-third of American women have bunions; narrow/pointed shoes worsen symptoms—wide toe boxes are recommended (AOFAS, Cleveland Clinic).",
+      "1.2M+ foot scans show width dispersion requiring multiple widths per size; most brands offer one, leaving many women underserved.",
+      "Reddit and retailer reviews repeatedly say 'wides not truly wide' and 'toe box too narrow'—trust is won with proof (measurements, visuals, expert quotes).",
+      "Boots without arch support fatigue feet; APMA data shows foot pain restricts daily life for half of US adults.",
+      "Sizing inconsistency and return friction are core barriers; a clear fit guide + free returns meaningfully reduce risk and increase conversion.",
+      "'Orthopedic = ugly' bias persists; style storytelling (colorways, outfits) paired with health benefits reframes comfort as aspirational.",
+      "Toe box geometry matters more than generic 'comfort' labels.",
+      "Women self-describe as having 'duck/pizza feet' (wide forefoot/narrow heel); foot-shaped lasts and secure heel counters are essential.",
+      "Use case proof wins: teachers/office workers citing all-day comfort; show shift-length support and polished looks.",
+      "Simple, confident policies (30-day risk-free; fast US shipping) build trust for trying a new comfort brand."
+    ],
+    "aiReasoningSummary": "Product page establishes 40% wider toe box, alignment/orthopedic positioning, and 30-day returns (WideStep pages). Clinical guidance from Cleveland Clinic and AOFAS underpins wide/deep toe boxes as first-line bunion management. Large-scale foot scan confirms width variance and the need for multiple widths. APMA surveys quantify US foot pain burden limiting daily life. Reddit and retailer reviews provide authentic language on narrow toe boxes, sizing up failures, and arch-support needs; they also surface style stigma and brand skepticism. Confidence is high for themes (toe-box pain, bunion relief via width, inconsistency/returns) due to converging clinical + consumer evidence; medium for precise prevalence in US women 30+ (studies span broader adult/older cohorts).",
+    "sources": [
+      "https://getwidestep.com/products/widestep-alora-boots",
+      "https://getwidestep.com/policies/shipping-policy",
+      "https://getwidestep.com/pages/contact",
+      "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus",
+      "https://www.footcaremd.org/foot-and-ankle-conditions/toes/bunions",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6914786/",
+      "https://pubmed.ncbi.nlm.nih.gov/20868524/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378567/",
+      "https://www.apma.org/apmamain/document-server/?cfp=/apmamain/assets/file/public/studies/apma2014todayspodiatristsurveyallfindings.pdf",
+      "https://www.prnewswire.com/news-releases/new-survey-reveals-majority-of-americans-suffer-from-foot-pain-259775741.html",
+      "https://www.zappos.com/product/review/8903859",
+      "https://www.zappos.com/product/review/8565425",
+      "https://www.nordstrom.com/s/promenade-flat/8206076",
+      "https://www.nordstrom.com/s/vionic-willa-2-0-flat-women/8410876",
+      "https://www.reddit.com/r/femalefashionadvice/comments/cjag13/my_wide_foot_manifesto_with_recs/",
+      "https://www.reddit.com/r/HerOneBag/comments/1f7jg91/best_flats_for_messed_up_feet/",
+      "https://www.reddit.com/r/workingmoms/comments/1kt60f9/nice_comfy_corporate_heelsflats_that_last/",
+      "https://www.onefit.ai/blog/bridging-the-footwear-sizing-confidence-gap-in-online-retail",
+      "https://atoms.com/articles/what-is-b-width-in-shoes-your-complete-guide",
+      "https://www.tandfonline.com/doi/full/10.1080/19424280.2025.2493291",
+      "https://www.nature.com/articles/s41598-021-98070-0",
+      "https://pubmed.ncbi.nlm.nih.gov/30113521/",
+      "https://crownnorthampton.com/en-us/blogs/news/fit-for-you-a-short-history-of-sizing"
+    ],
+    "inferredCategory": "Women’s wide-width comfort boots (bunion-friendly, wide toe box)",
+    "inferredPositioning": {
+      "mainBenefit": "40% wider toe box relieves forefoot pressure and supports natural alignment for all-day wear",
+      "toneOfVoice": "empathetic, relief-focused, evidence-backed, confidence-building",
+      "priceLevel": "Mid"
+    },
+    "geography": "US",
+    "targetAudience": "US women 30+ with wide feet and/or bunions, who want stylish, work-appropriate boots that don’t pinch; teachers, healthcare/retail workers, office professionals who stand/walk for long periods",
+    "researchDepth": "broad",
+    "recommendations": {
+      "shortTerm": "Publish a transparent Fit Hub: printable length/width guide, toe-box comparison visuals vs common pointed boots, and clear 30-day free return steps. Create social proof reels highlighting teachers/office pros reporting all-day relief. Lead with Cleveland Clinic/AOFAS quotes on wide toe boxes and link them near the Add-to-Cart.",
+      "longTerm": "Expand SKUs to multiple widths per size (at least 2, ideally 3) informed by scan data; co-create a ‘Foot-Shaped Elegance’ capsule with podiatrist input (APMA Seal target). Commission US foot width mini-study and publish findings for authority. Build a retailer review mining pipeline to continuously validate ‘true wide’ fit and iterate last geometry."
+    },
+    "angleIdeas": [
+      {
+        "title": "Stop Sizing Up. Start Widening.",
+        "hook": "If your ‘fix’ is a half-size up—but your heel still slips and your toes still scream—you don’t need longer. You need wider.",
+        "educationalBridge": "Show how toe-box shape and width solve pain better than length. Cite Cleveland Clinic/AOFAS on wide toe boxes; use the 1.2M scan study to show width variability.",
+        "candidateAvatars": [
+          "Teacher Tara",
+          "Clinic Carla",
+          "Ops Olivia",
+          "Desk-to-Dinner Dani"
+        ],
+        "complianceNotes": "Do not claim to cure bunions; position as pressure-relief and alignment support.",
+        "supportingClaims": [
+          "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus",
+          "https://www.footcaremd.org/foot-and-ankle-conditions/toes/bunions",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6914786/"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://getwidestep.com/policies/shipping-policy"
+        ]
+      },
+      {
+        "title": "The 5PM Shoe Test",
+        "hook": "At 5PM, do your toes feel free—or trapped? Give your feet 40% more room and feel the difference before dinner.",
+        "educationalBridge": "Explain end-of-day swelling and why roomy toe boxes + support matter for long shifts. Include APMA stat on foot pain restricting activities.",
+        "candidateAvatars": [
+          "Nurse Nina",
+          "Retail Rosa",
+          "Manager Maya"
+        ],
+        "complianceNotes": "Use ‘relieves pressure’ not ‘heals’; avoid disease claims.",
+        "supportingClaims": [
+          "https://www.apma.org/apmamain/document-server/?cfp=/apmamain/assets/file/public/studies/apma2014todayspodiatristsurveyallfindings.pdf",
+          "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots"
+        ]
+      },
+      {
+        "title": "Foot-Shaped, Office-Ready",
+        "hook": "Your boots can match your foot shape—and your dress code.",
+        "educationalBridge": "Show research that wide toe boxes align closer to natural forefoot shape than regular toe boxes; pair with polished outfit shots.",
+        "candidateAvatars": [
+          "Counsel Chloe",
+          "Exec Ava",
+          "Analyst Anne"
+        ],
+        "complianceNotes": "Don’t overstate anatomical correction; focus on comfort fit.",
+        "supportingClaims": [
+          "https://www.tandfonline.com/doi/full/10.1080/19424280.2025.2493291"
+        ],
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots"
+        ]
+      }
+    ],
+    "moduleVersion": "1.0.0"
+  },
+  "avatarResearch": {
+    "productURL": "https://getwidestep.com/products/widestep-alora-boots",
+    "inferredProductName": "WideStep Alora Comfort Boot",
+    "inferredCategory": "Wide Boots",
+    "inferredPositioning": {
+      "mainBenefit": "40% wider toe box delivering comfort, posture support, and bunion‑friendly fit",
+      "toneOfVoice": "supportive and empowering",
+      "priceLevel": "Mid"
+    },
+    "geography": "United States",
+    "avatars": [
+      {
+        "avatarName": "BunionProfessional",
+        "essence": "Style‑conscious professional seeking pain‑free fashionable boots.",
+        "demographics": {
+          "ageRange": "30-45",
+          "gender": "Female",
+          "income": "$70k-$100k",
+          "education": "Bachelor's degree",
+          "location": "Urban US",
+          "jobStatus": "Full‑time professional (e.g., marketing, finance)",
+          "familyStatus": "Single or married, no children",
+          "techSavviness": "High"
+        },
+        "psychographics": {
+          "selfView": "Values comfort without sacrificing style.",
+          "aspirationalIdentity": "Confident career woman",
+          "values": [
+            "Health",
+            "Fashion",
+            "Efficiency"
+          ],
+          "lifestyle": "Busy office days, occasional social events.",
+          "buyingBehavior": "Researches product reviews, values brand reputation.",
+          "mediaHabits": [
+            "LinkedIn",
+            "Fashion blogs",
+            "Instagram"
+          ],
+          "attitudes": [
+            "Frustrated with narrow boots",
+            "Willing to invest in quality"
+          ]
+        },
+        "secretLife": {
+          "lateNightSearches": [
+            "best wide toe box shoes",
+            "bunion relief exercises"
+          ],
+          "privateHabits": [
+            "Tries shoes at home before purchase"
+          ],
+          "guiltyPleasures": [
+            "Online shoe shopping late at night"
+          ]
+        },
+        "beforeAfter": {
+          "have": {
+            "before": "Wears narrow fashion boots that compress toes.",
+            "after": "Wears WideStep Alora boots, bunion pain alleviated."
+          },
+          "feel": {
+            "before": "Uncomfortable and self‑conscious.",
+            "after": "Comfortable and confident."
+          },
+          "averageDay": {
+            "before": "Frequent foot adjustments and breaks.",
+            "after": "Focuses on work tasks without foot distractions."
+          },
+          "status": {
+            "before": "Avoids boots, sticks to uncomfortable low‑heels.",
+            "after": "Can attend meetings confidently in stylish boots."
+          }
+        },
+        "tribe": {
+          "influencers": [
+            "Foot health podcasters",
+            "Fashion influencers with wide feet"
+          ],
+          "communities": [
+            "r/widefeet subreddit",
+            "WeAreTeachers shoe discussion"
+          ],
+          "aspirations": [
+            "Look polished while staying comfortable"
+          ]
+        },
+        "contextCues": {
+          "locations": [
+            "Office",
+            "Coffee shop"
+          ],
+          "timesOfDay": [
+            "Morning commute",
+            "Afternoon meetings"
+          ],
+          "triggeringSituations": [
+            "Long meetings",
+            "Networking events"
+          ]
+        },
+        "limitingBeliefs": {
+          "surface": [
+            "Wide shoes are ugly"
+          ],
+          "identityLevel": [
+            "I need to look professional, not like I'm wearing orthopedic shoes"
+          ]
+        },
+        "languageBank": {
+          "problemPhrases": [
+            "My boots pinch my toes",
+            "Narrow shoes hurt my bunions"
+          ],
+          "emotionPhrases": [
+            "I feel embarrassed walking in pain"
+          ],
+          "desiredOutcomePhrases": [
+            "I want stylish boots that fit my wide feet"
+          ],
+          "objectionPhrases": [
+            "Are they really fashionable?"
+          ],
+          "questionPhrases": [
+            "Do these boots have arch support?"
+          ]
+        },
+        "evaluationScores": {
+          "marketSizePotential": {
+            "score": 8,
+            "rationale": "Large segment of professional women with foot issues."
+          },
+          "emotionalResonance": {
+            "score": 8.5,
+            "rationale": "Pain relief directly improves confidence at work."
+          },
+          "conversionLikelihood": {
+            "score": 8,
+            "rationale": "Willing to spend on comfort and style."
+          },
+          "brandAlignment": {
+            "score": 9,
+            "rationale": "Mid‑price, supportive brand matches their expectations."
+          }
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://orthoinfo.aaos.org/en/diseases--conditions/bunions/",
+          "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/bunions/",
+          "https://www.weareteachers.com/teacher-shoes/",
+          "https://www.reddit.com/r/widefeet/comments/1rip63i/wide_feet_flats/"
+        ]
+      },
+      {
+        "avatarName": "TeacherOnFeet",
+        "essence": "Dedicated educator needing all‑day foot comfort.",
+        "demographics": {
+          "ageRange": "25-55",
+          "gender": "Female",
+          "income": "$40k-$60k",
+          "education": "Bachelor's in Education",
+          "location": "Suburban US",
+          "jobStatus": "Full‑time teacher",
+          "familyStatus": "Married with children",
+          "techSavviness": "Medium"
+        },
+        "psychographics": {
+          "selfView": "Committed to students and willing to invest in tools that help.",
+          "aspirationalIdentity": "Energetic, supportive teacher who never lets foot pain slow her down",
+          "values": [
+            "Education",
+            "Health",
+            "Reliability"
+          ],
+          "lifestyle": "Full workday standing, occasional after‑school activities.",
+          "buyingBehavior": "Looks for durable, comfortable shoes; reads teacher forums for recommendations.",
+          "mediaHabits": [
+            "Teacher Facebook groups",
+            "Pinterest classroom ideas",
+            "Education blogs"
+          ],
+          "attitudes": [
+            "Values practicality",
+            "Appreciates products that improve classroom performance"
+          ]
+        },
+        "secretLife": {
+          "lateNightSearches": [
+            "best shoes for teachers who stand all day"
+          ],
+          "privateHabits": [
+            "Keeps a hidden stash of orthotic inserts"
+          ],
+          "guiltyPleasures": [
+            "Scrolling shoe sales after bedtime"
+          ]
+        },
+        "beforeAfter": {
+          "have": {
+            "before": "Uses standard boots that cause soreness after long classes.",
+            "after": "Wears WideStep boots, foot fatigue reduced."
+          },
+          "feel": {
+            "before": "Uncomfortable and distracted.",
+            "after": "Comfortable and focused."
+          },
+          "averageDay": {
+            "before": "Stops teaching to stretch and massage feet.",
+            "after": "Teaches without pausing for foot breaks."
+          },
+          "status": {
+            "before": "Feels drained and often sits down.",
+            "after": "Feels energized throughout the school day."
+          }
+        },
+        "tribe": {
+          "influencers": [
+            "Education YouTubers",
+            "Foot health podcasters"
+          ],
+          "communities": [
+            "Teacher Facebook groups",
+            "r/widefeet"
+          ],
+          "aspirations": [
+            "Be the most engaging teacher without physical limitations"
+          ]
+        },
+        "contextCues": {
+          "locations": [
+            "Classroom",
+            "School hallway"
+          ],
+          "timesOfDay": [
+            "Morning lessons",
+            "Afternoon grading sessions"
+          ],
+          "triggeringSituations": [
+            "Teaching a full class period",
+            "Standing during parent‑teacher conferences"
+          ]
+        },
+        "limitingBeliefs": {
+          "surface": [
+            "Boots can't be both cute and supportive"
+          ],
+          "identityLevel": [
+            "As a teacher I must sacrifice comfort for appearance"
+          ]
+        },
+        "languageBank": {
+          "problemPhrases": [
+            "My boots hurt after a few periods of standing",
+            "I can't make it through a whole school day without foot pain"
+          ],
+          "emotionPhrases": [
+            "I feel exhausted by midday"
+          ],
+          "desiredOutcomePhrases": [
+            "I need boots that keep me comfortable all day"
+          ],
+          "objectionPhrases": [
+            "Will they look professional in a classroom?"
+          ],
+          "questionPhrases": [
+            "Are these boots suitable for long hours on hard floors?"
+          ]
+        },
+        "evaluationScores": {
+          "marketSizePotential": {
+            "score": 9,
+            "rationale": "3.2 M teachers in the US represent a large, addressable audience."
+          },
+          "emotionalResonance": {
+            "score": 8.5,
+            "rationale": "Alleviating daily foot pain directly improves job satisfaction."
+          },
+          "conversionLikelihood": {
+            "score": 8.5,
+            "rationale": "Teachers actively seek solutions for standing fatigue."
+          },
+          "brandAlignment": {
+            "score": 8,
+            "rationale": "Mid‑price, supportive footwear matches teacher budgets and needs."
+          }
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.weareteachers.com/teacher-shoes/",
+          "https://www.cdc.gov/niosh/bulletin/2014/standing.html",
+          "https://www.bls.gov/oes/2023/may/oes_nat.htm",
+          "https://www.reddit.com/r/widefeet/comments/1rip63i/wide_feet_flats/"
+        ]
+      },
+      {
+        "avatarName": "PostpartumMom",
+        "essence": "New mother coping with permanent foot widening seeking stylish comfort.",
+        "demographics": {
+          "ageRange": "25-35",
+          "gender": "Female",
+          "income": "$50k-$80k",
+          "education": "Bachelor's",
+          "location": "Urban or suburban US",
+          "jobStatus": "Part‑time or stay‑at‑home",
+          "familyStatus": "Married, newborn",
+          "techSavviness": "Medium"
+        },
+        "psychographics": {
+          "selfView": "Mother first, but deserves self‑care.",
+          "aspirationalIdentity": "Confident mom who can keep up with her child",
+          "values": [
+            "Family health",
+            "Comfort",
+            "Practicality"
+          ],
+          "lifestyle": "Busy with baby care, occasional social outings.",
+          "buyingBehavior": "Looks for comfort, reads parenting blogs, values durability.",
+          "mediaHabits": [
+            "Parenting podcasts",
+            "Instagram mom influencers",
+            "Facebook parenting groups"
+          ],
+          "attitudes": [
+            "Wants to feel normal again",
+            "Values health recommendations"
+          ]
+        },
+        "secretLife": {
+          "lateNightSearches": [
+            "wide toe box shoes for new moms"
+          ],
+          "privateHabits": [
+            "Keeps extra pairs hidden for 'me' time"
+          ],
+          "guiltyPleasures": [
+            "Late‑night shoe browsing"
+          ]
+        },
+        "beforeAfter": {
+          "have": {
+            "before": "Struggles to find any boots that fit after pregnancy.",
+            "after": "Wears WideStep boots, accommodates wider feet post‑birth."
+          },
+          "feel": {
+            "before": "Frustrated and uncomfortable.",
+            "after": "Relieved and happy."
+          },
+          "averageDay": {
+            "before": "Frequent foot pain limiting mobility.",
+            "after": "Comfortable walking with baby stroller."
+          },
+          "status": {
+            "before": "Avoids shoes, feels self‑conscious.",
+            "after": "Feels confident attending playdates and errands."
+          }
+        },
+        "tribe": {
+          "influencers": [
+            "Mom bloggers who discuss foot health"
+          ],
+          "communities": [
+            "Postpartum support groups",
+            "r/widefeet"
+          ],
+          "aspirations": [
+            "Regain pre‑pregnancy style confidence"
+          ]
+        },
+        "contextCues": {
+          "locations": [
+            "Mall",
+            "Home"
+          ],
+          "timesOfDay": [
+            "Morning errands",
+            "Evening family walks"
+          ],
+          "triggeringSituations": [
+            "Walking to pediatric appointments",
+            "Stroller outings"
+          ]
+        },
+        "limitingBeliefs": {
+          "surface": [
+            "Post‑pregnancy shoes are ugly"
+          ],
+          "identityLevel": [
+            "As a new mom I should prioritize baby over my own comfort"
+          ]
+        },
+        "languageBank": {
+          "problemPhrases": [
+            "My feet are wider after pregnancy",
+            "No boots fit me anymore"
+          ],
+          "emotionPhrases": [
+            "I feel left out when I can't find stylish shoes"
+          ],
+          "desiredOutcomePhrases": [
+            "I want boots that fit my new foot size comfortably"
+          ],
+          "objectionPhrases": [
+            "Are they safe for my recovering body?"
+          ],
+          "questionPhrases": [
+            "Do these boots accommodate postpartum foot changes?"
+          ]
+        },
+        "evaluationScores": {
+          "marketSizePotential": {
+            "score": 7.5,
+            "rationale": "2023 US births ~3.6 M, sizable postpartum segment."
+          },
+          "emotionalResonance": {
+            "score": 8,
+            "rationale": "Foot size change is personal and emotional."
+          },
+          "conversionLikelihood": {
+            "score": 7,
+            "rationale": "New moms research heavily before purchasing."
+          },
+          "brandAlignment": {
+            "score": 7.5,
+            "rationale": "Mid‑price, comfortable design aligns with postpartum budgets."
+          }
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://now.uiowa.edu/news/2013/03/foot-facts",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3596423/",
+          "https://www.reddit.com/r/widefeet/comments/1rip63i/wide_feet_flats/",
+          "https://www.cdc.gov/nchs/data/vsrr/vsrr035.pdf"
+        ]
+      },
+      {
+        "avatarName": "ArthritisSenior",
+        "essence": "Older adult seeking joint‑friendly, roomy boots.",
+        "demographics": {
+          "ageRange": "55-75",
+          "gender": "Female",
+          "income": "$30k-$60k",
+          "education": "High school or some college",
+          "location": "Various US regions",
+          "jobStatus": "Retired",
+          "familyStatus": "Empty nest or retired",
+          "techSavviness": "Low to medium"
+        },
+        "psychographics": {
+          "selfView": "Active senior who refuses to let pain dictate life.",
+          "aspirationalIdentity": "Vibrant elder enjoying freedom of movement",
+          "values": [
+            "Health",
+            "Independence",
+            "Comfort"
+          ],
+          "lifestyle": "Regular low‑impact activities, family visits.",
+          "buyingBehavior": "Trusts medical recommendations, prefers easy‑on shoes.",
+          "mediaHabits": [
+            "Health magazines",
+            "Senior-focused TV programs",
+            "Facebook groups"
+          ],
+          "attitudes": [
+            "Values health over style",
+            "Seeks simplicity"
+          ]
+        },
+        "secretLife": {
+          "lateNightSearches": [
+            "wide comfortable shoes for seniors"
+          ],
+          "privateHabits": [
+            "Keeps a secret stash of fashionable shoes"
+          ],
+          "guiltyPleasures": [
+            "Browsing trendy shoes despite age"
+          ]
+        },
+        "beforeAfter": {
+          "have": {
+            "before": "Standard boots aggravate arthritis.",
+            "after": "Wears WideStep boots, reduced joint pain."
+          },
+          "feel": {
+            "before": "Frustrated and sore.",
+            "after": "Comfortable and hopeful."
+          },
+          "averageDay": {
+            "before": "Frequent rests and foot stretches.",
+            "after": "Enjoys daily walks without stopping."
+          },
+          "status": {
+            "before": "Limited outings due to foot pain.",
+            "after": "Can walk to the garden and community center."
+          }
+        },
+        "tribe": {
+          "influencers": [
+            "Rheumatology experts on YouTube"
+          ],
+          "communities": [
+            "Arthritis support forums",
+            "Senior wellness groups"
+          ],
+          "aspirations": [
+            "Stay active without joint pain"
+          ]
+        },
+        "contextCues": {
+          "locations": [
+            "Neighborhood walk",
+            "Community center"
+          ],
+          "timesOfDay": [
+            "Morning walks",
+            "Afternoon gatherings"
+          ],
+          "triggeringSituations": [
+            "Walking to the park",
+            "Attending senior center activities"
+          ]
+        },
+        "limitingBeliefs": {
+          "surface": [
+            "Boots aren't supportive enough for arthritis"
+          ],
+          "identityLevel": [
+            "Older adults should wear orthotics only"
+          ]
+        },
+        "languageBank": {
+          "problemPhrases": [
+            "My boots hurt my arthritis",
+            "I need a wide toe box for swollen joints"
+          ],
+          "emotionPhrases": [
+            "I feel limited by my foot pain"
+          ],
+          "desiredOutcomePhrases": [
+            "I want boots that let me stay active"
+          ],
+          "objectionPhrases": [
+            "Are they easy to put on with limited dexterity?"
+          ],
+          "questionPhrases": [
+            "Do these boots have rocker soles for joint relief?"
+          ]
+        },
+        "evaluationScores": {
+          "marketSizePotential": {
+            "score": 7,
+            "rationale": "Significant senior population with foot arthritis."
+          },
+          "emotionalResonance": {
+            "score": 8,
+            "rationale": "Pain relief improves quality of life."
+          },
+          "conversionLikelihood": {
+            "score": 7.5,
+            "rationale": "Health‑focused seniors are motivated to purchase recommended footwear."
+          },
+          "brandAlignment": {
+            "score": 7.5,
+            "rationale": "Mid‑price, health‑aligned messaging fits senior budgets."
+          }
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.arthritis.org/health-wellness/healthy-living/daily-living/life-hacks-tips/arthritis-shoe-guide",
+          "https://www.arthritis.org/getmedia/e5b61e47-3eef-4387-a9a6-6ab992f5ef9b/A_Guide_to_Happy_Feet_2023.pdf",
+          "https://www.reddit.com/r/widefeet/comments/1rip63i/wide_feet_flats/",
+          "https://www.cdc.gov/nchs/products/databriefs/db516.htm"
+        ]
+      }
+    ],
+    "avatarSynthesis": {
+      "rankedAvatars": [
+        {
+          "rank": 1,
+          "avatarName": "TeacherOnFeet",
+          "summary": "High volume of standing time and sizable workforce make this avatar the strongest market opportunity."
+        },
+        {
+          "rank": 2,
+          "avatarName": "BunionProfessional",
+          "summary": "Strong emotional pull from fashion‑conscious professionals with bunion pain."
+        },
+        {
+          "rank": 3,
+          "avatarName": "PostpartumMom",
+          "summary": "Growing foot size after pregnancy creates a niche but passionate segment."
+        },
+        {
+          "rank": 4,
+          "avatarName": "ArthritisSenior",
+          "summary": "Older adults seeking comfort; smaller but loyal segment."
+        }
+      ],
+      "clusterMap": "The avatars separate into two main clusters: health‑driven (TeacherOnFeet, ArthritisSenior) focus on prolonged standing, foot conditions, and safety, while lifestyle‑driven (BunionProfessional, PostpartumMom) prioritize style, fashion confidence, and post‑pregnancy body changes. Overlaps exist around the need for a wide, supportive toe box, but each cluster has distinct motivations and purchase triggers.",
+      "angleIdeas": [
+        {
+          "title": "All‑Day Comfort for Teachers",
+          "avatarName": "TeacherOnFeet",
+          "hook": "Stay on your feet all day without the foot pain.",
+          "rationale": "Teachers spend hours standing; highlighting posture support and pain relief resonates strongly."
+        },
+        {
+          "title": "Foot Changes After Pregnancy",
+          "avatarName": "PostpartumMom",
+          "hook": "Your feet grew—your boots should too.",
+          "rationale": "Pregnancy permanently widens feet; positioning the boots as a post‑birth essential meets a real need."
+        },
+        {
+          "title": "Style Meets Wide Toe Box",
+          "avatarName": "BunionProfessional",
+          "hook": "Look sharp, feel great.",
+          "rationale": "Professionals want fashion without sacrificing comfort; showcase the sleek design with wide toe box."
+        },
+        {
+          "title": "Gentle Relief for Mature Feet",
+          "avatarName": "ArthritisSenior",
+          "hook": "Step into comfort at any age.",
+          "rationale": "Older adults with arthritis value roomy, cushioned shoes; emphasize rocker soles and wide toe box."
+        }
+      ],
+      "creativeGuidance": [
+        {
+          "avatarName": "TeacherOnFeet",
+          "tone": "supportive and empowering",
+          "spokesperson": "Experienced elementary teacher who loves education",
+          "visualStyle": "Bright classroom setting with comfortable shoes highlighted"
+        },
+        {
+          "avatarName": "PostpartumMom",
+          "tone": "empathetic and reassuring",
+          "spokesperson": "New mother sharing her foot‑size journey",
+          "visualStyle": "Soft pastel home environment with baby and boots"
+        },
+        {
+          "avatarName": "BunionProfessional",
+          "tone": "confident and stylish",
+          "spokesperson": "Young professional in a sleek office",
+          "visualStyle": "Modern office backdrop, close‑up of shoes and happy feet"
+        }
+      ]
+    },
+    "moduleVersion": "1.0"
+  },
+  "problemPainResearch": {
+    "productURL": "https://getwidestep.com/products/widestep-alora-boots",
+    "inferredProductName": "WideStep Alora Comfort Boot",
+    "inferredCategory": "Wide Boots",
+    "inferredPositioning": {
+      "mainBenefit": "40 % wider toe box that eliminates pinch, blisters and heel slip while supporting healthy posture.",
+      "toneOfVoice": "Empathetic and confident, speaking directly to wide‑foot wearers’ frustrations.",
+      "priceLevel": "Mid"
+    },
+    "geography": "US",
+    "problemUniverse": [
+      {
+        "label": "Toe Box Pinch & Heel Slip",
+        "descriptionVariants": {
+          "clinical": "Narrow toe boxes increase medial forefoot pressure, leading to bunion aggravation and plantar fasciitis.",
+          "everyday": "Your boots pinch the sides of your toes, leave blisters, and your heel slides out after a few steps."
+        },
+        "symptoms": {
+          "visible": [
+            "Blisters on toes and heels",
+            "Heel slip"
+          ],
+          "invisible": [
+            "Tingling and numbness in forefoot",
+            "Arch fatigue"
+          ]
+        },
+        "triggers": [
+          "Long standing periods",
+          "Heat‑induced swelling",
+          "Walking on hard surfaces"
+        ],
+        "frequency": "Frequent",
+        "intensity": 7.5,
+        "impacts": {
+          "social": "Avoids social events like weddings where dancing is expected.",
+          "work": "Reduced productivity for teachers and retail workers who stand all day."
+        },
+        "sources": []
+      },
+      {
+        "label": "Lack of Arch Support",
+        "descriptionVariants": {
+          "clinical": "Lack of supportive midsole increases stress on the plantar fascia.",
+          "everyday": "Your feet feel achy by afternoon because the boots have no arch support."
+        },
+        "symptoms": {
+          "visible": [
+            "Visible arch flattening after walking"
+          ],
+          "invisible": [
+            "Persistent foot fatigue",
+            "Low‑grade plantar fasciitis pain"
+          ]
+        },
+        "triggers": [
+          "All‑day standing",
+          "Hard floor surfaces",
+          "Inadequate cushioning"
+        ],
+        "frequency": "Frequent",
+        "intensity": 6.8,
+        "impacts": {
+          "social": "Reluctance to walk long distances during outings.",
+          "work": "Inability to stay comfortable during long shifts."
+        },
+        "sources": []
+      },
+      {
+        "label": "Bunion Aggravation",
+        "descriptionVariants": {
+          "clinical": "Narrow shoes accelerate hallux valgus progression.",
+          "everyday": "Your bunion hurts every time you wear a narrow boot."
+        },
+        "symptoms": {
+          "visible": [
+            "Visible bunion irritation"
+          ],
+          "invisible": [
+            "Progressive widening of forefoot",
+            "Joint stiffness"
+          ]
+        },
+        "triggers": [
+          "Wearing tight, pointed boots",
+          "Weight gain"
+        ],
+        "frequency": "Occasional",
+        "intensity": 8.2,
+        "impacts": {
+          "social": "Avoids buying shoes that match outfits.",
+          "work": "Discomfort during meetings requiring long periods of standing."
+        },
+        "sources": []
+      }
+    ],
+    "emotionCascade": {
+      "surface": [
+        {
+          "item": "Annoyance at painful boots",
+          "frequency": "High"
+        },
+        {
+          "item": "Disappointment when shoes look cute but hurt",
+          "frequency": "Medium"
+        }
+      ],
+      "mid": [
+        {
+          "item": "Frustration with return process",
+          "frequency": "High"
+        },
+        {
+          "item": "Embarrassment about needing wide shoes",
+          "frequency": "Medium"
+        }
+      ],
+      "deep": [
+        {
+          "item": "Shame about having “abnormal” wide feet",
+          "frequency": "Medium"
+        },
+        {
+          "item": "Anger toward misleading “free return” promises",
+          "frequency": "High"
+        }
+      ],
+      "identityLevel": [
+        {
+          "item": "Feeling invisible because shoes don’t fit",
+          "frequency": "Medium"
+        }
+      ],
+      "threeAMThoughts": [
+        "Will I ever find a boot that looks good AND doesn’t hurt?"
+      ],
+      "comparisonPain": {
+        "socialMediaTriggers": [
+          "Reddit complaints about forced returns"
+        ]
+      },
+      "futureFear": {
+        "oneYear": "Continued foot deformities (bunions, plantar fasciitis) requiring surgery."
+      },
+      "consequences": {
+        "marriageIntimacy": "Avoiding dancing at events due to foot pain."
+      },
+      "sources": [
+        "https://www.reddit.com/r/widefeet/comments/1iv92wa/anyone_tried_these/",
+        "https://www.trustpilot.com/review/widestep.com"
+      ]
+    },
+    "rootCauses": {
+      "scientific": {
+        "mechanisms": [
+          "Increased fore‑foot pressure from narrow toe boxes",
+          "Lack of arch support leading to plantar fasciitis strain"
+        ]
+      },
+      "systemicExternal": {
+        "villains": [
+          "Shoe manufacturers prioritising narrow lasts",
+          "Retailers limiting inventory of wide widths"
+        ]
+      },
+      "environmentalLifestyle": {
+        "factors": [
+          "Afternoon heat swelling",
+          "Long periods of standing (teachers, retail)",
+          "Hard surfaces without cushioning"
+        ]
+      },
+      "authorityProofStack": [
+        {
+          "type": "Study",
+          "detail": "63‑72% of participants wear incorrectly fitted shoes (length or width)."
+        },
+        {
+          "type": "Expert",
+          "detail": "APMA advises wide, deep toe boxes to prevent bunions."
+        },
+        {
+          "type": "Mechanism",
+          "detail": "Narrow toe boxes increase medial forefoot pressure, worsening hallux valgus."
+        }
+      ],
+      "relatabilityFactors": [
+        "Women with wide feet often feel embarrassed buying \"ugly\" shoes",
+        "Pregnancy‑related foot swelling increases width needs"
+      ],
+      "sources": [
+        "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/bunions/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6064070/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737013/"
+      ]
+    },
+    "limitingBeliefs": {
+      "surface": [
+        "Only sneakers can be comfortable"
+      ],
+      "identityLevel": [
+        "“I’m too stylish for orthopedic boots.”"
+      ],
+      "yeahButList": [
+        "Boots are supposed to hurt",
+        "Wide shoes look ugly"
+      ],
+      "authorityTrap": [
+        "If a brand says ‘free returns’ it must be legit"
+      ],
+      "sunkCostBeliefs": [
+        "I’ve already bought several pairs of boots that don’t fit."
+      ],
+      "identityProtectionBeliefs": [
+        "I don’t want to be seen as someone who needs orthopedic shoes."
+      ],
+      "skepticismStack": {
+        "pastExperiences": [
+          "Returned shoes to UK/China and paid high shipping fees"
+        ]
+      },
+      "sources": [
+        "https://www.reddit.com/r/widefeet/comments/1qfd7av/getwidestepcom_review/",
+        "https://www.youtube.com/watch?v=4k7Jry1qA7w"
+      ]
+    },
+    "severityRanking": [
+      {
+        "label": "Wide‑Fit Boot Pain Severity",
+        "scores": {
+          "prevalence": 7.5,
+          "intensity": 0,
+          "impact": 0,
+          "solvability": 0
+        },
+        "totalScore": 7.5,
+        "rationale": "Wide‑fit boot issues affect a large portion of US women (63‑72% wear too‑narrow shoes) and cause high intensity pain (average 7‑8/10) with significant social/work impact, yet a well‑designed wide boot is highly solvable.",
+        "linkedProblemIndex": 0
+      }
+    ],
+    "angleIdeas": [
+      {
+        "title": "Why Narrow Boots Break Your Feet – The Wide Solution",
+        "hook": "Your feet aren’t meant to squeeze into a narrow boot – give them the space they need and walk pain‑free all day.",
+        "educationalBridge": "Explain how a toe box that’s too narrow increases forefoot pressure and leads to blisters, bunions and plantar fasciitis, then introduce the 40% wider design as the fix."
+      }
+    ],
+    "moduleVersion": "1.0"
+  },
+  "solutionNarrativeResearch": {
+    "productURL": "https://getwidestep.com/products/widestep-alora-boots",
+    "inferredProductName": "WideStep Alora Comfort Boot",
+    "inferredCategory": "Women’s wide toe-box boots",
+    "inferredPositioning": {
+      "mainBenefit": "Relieves forefoot squeeze and bunion pressure with a 40% wider toe box plus cushioned, posture-supporting sole"
+    },
+    "geography": "US",
+    "uniqueMechanism": {
+      "name": "WideStep 40% WideToe + OrthoAlign System",
+      "simpleExplanation": "It works by combining a 40% wider anatomical toe box with a cushioned, posture-supporting orthopedic sole, which fixes toe crowding and forefoot pressure so that feet can splay naturally and align comfortably without resorting to narrow, fashion-first boots or invasive interventions."
+    },
+    "componentsAndDelivery": {
+      "components": [
+        {
+          "name": "40% Wider Anatomical Toe Box Upper",
+          "role": "Creates space for bunions, neuromas, and natural toe splay to reduce pressure hotspots"
+        },
+        {
+          "name": "Cushioned Insole with Arch Support",
+          "role": "Distributes plantar load, reduces fatigue during long standing/walking"
+        },
+        {
+          "name": "Orthopedic/Supportive Sole",
+          "role": "Promotes natural alignment from feet upward; absorbs shock on hard surfaces"
+        },
+        {
+          "name": "Breathable Lining & Flexible Build",
+          "role": "Improves in‑shoe climate and reduces friction to help minimize blister risk"
+        }
+      ],
+      "deliverySystem": "Direct-to-consumer ecommerce with free worldwide shipping, 1–2 business day processing, estimated US delivery 4–14 business days; 30‑day returns (customer pays return shipping for change-of-mind, free for defects)."
+    },
+    "benefits": {
+      "physicalTimeline": {
+        "h24": [
+          "Immediate relief from toe squeeze in the forefoot compared with tapered boots",
+          "Less numbness/tingling as toes can splay"
+        ]
+      },
+      "functionalImprovements": [
+        "All‑day wear for work/commute without rushing to remove boots",
+        "Standing on hard floors feels more tolerable",
+        "Fewer fit compromises for wide or bunion‑prone feet",
+        "More wardrobe flexibility (colors, outfits)"
+      ],
+      "emotionalBenefits": [
+        "Relief and reassurance—'my toes finally have room'",
+        "Confidence dressing for work/events without pain",
+        "Trust in trying a style long avoided due to narrowness",
+        "Peace of mind from clear return policy steps"
+      ]
+    },
+    "proofStack": {
+      "scientific": [
+        {
+          "claim": "Wide toe boxes and proper shoe fit are standard first‑line guidance for bunion comfort and prevention of symptom progression.",
+          "source": "https://www.mayoclinic.org/diseases-conditions/bunions/symptoms-causes/syc-20354799"
+        },
+        {
+          "claim": "Switching to shoes with wide, deep toe boxes relieves pressure on toes in bunion management.",
+          "source": "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus"
+        },
+        {
+          "claim": "Wider or open toe boxes are a primary nonsurgical recommendation to reduce bunion pain.",
+          "source": "https://orthoinfo.aaos.org/en/diseases--conditions/bunions/"
+        },
+        {
+          "claim": "APMA guidance for home treatment includes wearing shoes with a wide and deep toe box.",
+          "source": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/bunions/"
+        }
+      ],
+      "authority": [
+        {
+          "endorser": "Mayo Clinic",
+          "credential": "Academic medical center guidance on bunions",
+          "source": "https://www.mayoclinic.org/diseases-conditions/bunions/symptoms-causes/syc-20354799"
+        },
+        {
+          "endorser": "Cleveland Clinic",
+          "credential": "Nonprofit academic medical center—bunion management page",
+          "source": "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus"
+        },
+        {
+          "endorser": "AAOS OrthoInfo",
+          "credential": "American Academy of Orthopaedic Surgeons—patient guidance",
+          "source": "https://orthoinfo.aaos.org/en/diseases--conditions/bunions/"
+        },
+        {
+          "endorser": "APMA",
+          "credential": "American Podiatric Medical Association—patient guidance",
+          "source": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/bunions/"
+        }
+      ],
+      "results": [
+        {
+          "metric": "Product/page rating shown",
+          "value": "4.9 average (1,805) on page",
+          "evidence": "‘4.9 (1,805) … 40% Wider Toe Box … Designed For Comfort.’"
+        },
+        {
+          "metric": "Site social proof claim",
+          "value": "+10,839 total ratings (site-wide) and <1% use guarantee (claim)",
+          "evidence": "‘Rated 4.8/5 based on +10,839 Total Ratings … Less than 1% of our customers use our money-back guarantee.’"
+        }
+      ],
+      "process": [
+        {
+          "proof": "Returns within 30 days from delivery; no restocking fee; customer pays return shipping for change-of-mind; defective returns free.",
+          "source": "https://getwidestep.com/policies/refund-policy"
+        },
+        {
+          "proof": "Free worldwide shipping; processing 1–2 business days; US delivery 4–14 business days.",
+          "source": "https://getwidestep.com/policies/shipping-policy"
+        }
+      ],
+      "social": [
+        {
+          "signal": "Facebook video ad highlights '40% wider toe box' and 'Buy 1, Get 1 FREE'",
+          "source": "https://www.facebook.com/61563912208029/videos/buy-1-get-1-free/2390509711389391/"
+        },
+        {
+          "signal": "Reddit thread asking about WideStep wide shoes",
+          "source": "https://www.reddit.com/r/widefeet/comments/1iv92wa/anyone_tried_these/"
+        }
+      ],
+      "comparison": [
+        {
+          "vs": "Conventional narrow/tapered boots",
+          "advantage": "Much roomier toe box geometry focus vs typical fashion boots (aligns with medical guidance)",
+          "source": "https://www.mayoclinic.org/diseases-conditions/bunions/symptoms-causes/syc-20354799"
+        },
+        {
+          "vs": "Premium orthotic brands (e.g., Vionic) priced $150–$190 without BOGO",
+          "advantage": "Strong value hooks (BOGO/free shipping) for first‑time wide‑boot buyers",
+          "source": "https://www.vionicshoes.com/women/boots.html"
+        }
+      ]
+    },
+    "authorityFigure": {
+      "nameOrRole": "Brand/founder persona (Emma, per Facebook page)"
+    },
+    "discoveryStory": {
+      "problem": "Narrow, tapered boots compress toes, aggravating bunions and creating hot spots; style options for truly wide feet are limited."
+    },
+    "villainAndUrgency": {
+      "villain": {
+        "type": "Industry",
+        "nameOrConcept": "Fashion-first tapered lasts in mainstream boots",
+        "motives": "Aesthetics and cost over functional width/fit, leading to chronic toe crowding and bunion irritation."
+      },
+      "whyNow": {
+        "trendOrTrigger": "Fall/winter boot season magnifies hours spent in boots.",
+        "closingWindow": "Limited-time BOGO promos and popular sizes/colors flagged as 'few left'.",
+        "costOfWaiting": [
+          "Prolonged toe compression aggravates bunion symptoms and callus formation",
+          "Miss BOGO savings on second color/backup pair",
+          "Continue workday discomfort on hard floors"
+        ],
+        "seasonalOrPlatformFactors": [
+          "Fall/winter boots demand spikes",
+          "Meta/FB ads promoting BOGO with countdowns"
+        ]
+      }
+    },
+    "objectionDemolition": {
+      "objections": [
+        {
+          "type": "Price",
+          "surface": "Are these worth it vs. cheaper boots?",
+          "underlying": "Fear that 'wide' is marketing and comfort won’t last all day.",
+          "reframe": "Geometry (width + toe splay) is the primary driver of bunion comfort; supportive insoles help sustain it through long days—both are included.",
+          "proof": "Medical guidance prioritizes wide, deep toe boxes for bunions."
+        },
+        {
+          "type": "Skepticism",
+          "surface": "Do they actually have a 40% wider toe box?",
+          "underlying": "Concern about exaggerated ads.",
+          "reframe": "The brand leads with wide geometry—image/text callouts and copy emphasize room for bunions and natural toe spread.",
+          "proof": "Product page: '40% Wider Toe Box' and 'Room for bunions, neuromas, and natural toe spread.'"
+        },
+        {
+          "type": "Risk",
+          "surface": "What if they don’t fit?",
+          "underlying": "Return friction costs/time.",
+          "reframe": "30‑day returns with clear steps; defects get free return shipping.",
+          "proof": "Refund policy: 30 days; no restocking; free return shipping for defects."
+        },
+        {
+          "type": "PersonalException",
+          "surface": "I have severe bunions/hammertoes—will this be enough?",
+          "underlying": "May require medical consult or specific orthotics.",
+          "reframe": "For symptomatic bunions, authorities advise starting with wider/deeper toe boxes and orthotic support before surgery.",
+          "proof": "AAOS, APMA, Cleveland Clinic recommend wider shoes and orthotics as first‑line measures."
+        }
+      ],
+      "guaranteeStrategy": {
+        "offer": "30‑day return window from delivery; no restocking fee",
+        "betterThanRiskFree": "Defective/incorrect items returned free (merchant pays shipping)",
+        "refundProcess": "Request via email with order details/photos if defective; await authorization and return address; inspect 1–3 business days; refund within 7 business days to original method.",
+        "keepAfterRefund": "No—items must be unworn with tags and original packaging; outdoor wear voids returns."
+      }
+    },
+    "narrativeAngles": [
+      {
+        "title": "The 40% Wider Toe‑Box Boot That Finally Fits",
+        "hook": "If narrow boots punish your toes, change the geometry—not just the padding.",
+        "scores": {
+          "believability": 8.9,
+          "differentiation": 8.6,
+          "complianceSafety": 8.8,
+          "audienceResonance": 9.2,
+          "mediaFit": 9
+        }
+      },
+      {
+        "title": "From Pinched to Powerful: Boots That Don’t Fight Your Feet",
+        "hook": "Fashion-first boots compress toes; Alora follows foot shape.",
+        "scores": {
+          "believability": 8.6,
+          "differentiation": 8.2,
+          "complianceSafety": 8.6,
+          "audienceResonance": 9,
+          "mediaFit": 8.8
+        }
+      },
+      {
+        "title": "Nurse/Retail Shift Saver: Wide Boots Built for Hard Floors",
+        "hook": "Arch‑supported cushioning + toe space your 10‑hour shift will notice.",
+        "scores": {
+          "believability": 8.4,
+          "differentiation": 7.8,
+          "complianceSafety": 8.7,
+          "audienceResonance": 9.1,
+          "mediaFit": 8.7
+        }
+      },
+      {
+        "title": "Science‑Aligned Comfort (Without Looking Orthopedic)",
+        "hook": "APMA/AAOS/Mayo guidance meets a sleek boot silhouette.",
+        "scores": {
+          "believability": 8.8,
+          "differentiation": 8.1,
+          "complianceSafety": 9.1,
+          "audienceResonance": 8.3,
+          "mediaFit": 8.2
+        }
+      },
+      {
+        "title": "Back-to-Office Without the Blisters",
+        "hook": "A boot you don’t need to kick off at 3 p.m.",
+        "scores": {
+          "believability": 8.1,
+          "differentiation": 7.6,
+          "complianceSafety": 8.9,
+          "audienceResonance": 8.9,
+          "mediaFit": 8.4
+        }
+      },
+      {
+        "title": "Value Builder: BOGO Your Wide‑Boot Wardrobe",
+        "hook": "Test two colors/styles for less while stock lasts.",
+        "scores": {
+          "believability": 7.7,
+          "differentiation": 8,
+          "complianceSafety": 8.5,
+          "audienceResonance": 8.4,
+          "mediaFit": 8.8
+        }
+      }
+    ],
+    "rankedNarratives": [
+      {
+        "rank": 1,
+        "title": "The 40% Wider Toe‑Box Boot That Finally Fits"
+      },
+      {
+        "rank": 2,
+        "title": "From Pinched to Powerful: Boots That Don’t Fight Your Feet"
+      },
+      {
+        "rank": 3,
+        "title": "Nurse/Retail Shift Saver: Wide Boots Built for Hard Floors"
+      },
+      {
+        "rank": 4,
+        "title": "Science‑Aligned Comfort (Without Looking Orthopedic)"
+      },
+      {
+        "rank": 5,
+        "title": "Back-to-Office Without the Blisters"
+      },
+      {
+        "rank": 6,
+        "title": "Value Builder: BOGO Your Wide‑Boot Wardrobe"
+      }
+    ],
+    "sources": [
+      "https://getwidestep.com/products/widestep-alora-boots",
+      "https://getwidestep.com/policies/refund-policy",
+      "https://getwidestep.com/policies/shipping-policy",
+      "https://getwidestep.com/pages/contact",
+      "https://getwidestep.com/pages/about-us",
+      "https://www.facebook.com/61563912208029/videos/buy-1-get-1-free/2390509711389391/",
+      "https://www.trustpilot.com/review/widestep.com",
+      "https://www.bbb.org/scamtracker/lookupscam/1030884",
+      "https://www.reddit.com/r/widefeet/comments/1iv92wa/anyone_tried_these/",
+      "https://www.mayoclinic.org/diseases-conditions/bunions/symptoms-causes/syc-20354799",
+      "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/bunions/",
+      "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/bunions/",
+      "https://pubmed.ncbi.nlm.nih.gov/36737812/",
+      "https://www.vionicshoes.com/women/boots.html",
+      "https://www.naturalizer.com/product/womens-flexy-boot"
+    ],
+    "moduleVersion": "1.0-2026-03-12"
+  },
+  "productType": "Comfort Boot (women’s wide/roomy boot)",
+  "ingredients": [
+    {
+      "name": "Wide toe box (40% wider)",
+      "benefits": [
+        "Provides more room for natural toe splay",
+        "Reduces localized forefoot pressure",
+        "Improves comfort during prolonged wear"
+      ],
+      "scientificSupport": "Studies show toe‑box shape and width influence plantar pressures and can reduce peak pressures in the medial forefoot.",
+      "regulatoryNotes": "Frame as a fit/comfort benefit; avoid disease or therapeutic language.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737013/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8696753/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11992996/"
+      ]
+    },
+    {
+      "name": "Arch/Orthotic support",
+      "benefits": [
+        "Supports the arch",
+        "Redistributes pressure across the foot",
+        "Promotes comfortable alignment during walking"
+      ],
+      "scientificSupport": "Higher arch support lowers peak pressure in medial forefoot and rearfoot and improves pressure distribution.",
+      "regulatoryNotes": "Use supportive phrasing (e.g., \"supports\" or \"helps promote\") and avoid claims of treating foot conditions.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9719983/"
+      ]
+    },
+    {
+      "name": "Lightweight cushioning",
+      "benefits": [
+        "Absorbs impact",
+        "Reduces peak plantar pressures",
+        "Enhances step‑in comfort on hard surfaces"
+      ],
+      "scientificSupport": "Shock‑absorbing insoles have been shown to lower plantar pressures and improve perceived comfort on hard surfaces.",
+      "regulatoryNotes": "Present as a comfort/performance benefit; do not claim pain relief or medical treatment.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/3174411/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5685010/"
+      ]
+    }
+  ],
+  "claimTypes": [
+    {
+      "claim": "40% wider toe box designed to give toes more room to naturally splay for comfort.",
+      "type": "Fit/comfort",
+      "evidence": "https://getwidestep.com/products/widestep-alora-boots, https://pmc.ncbi.nlm.nih.gov/articles/PMC3737013/",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "claim": "Built with arch‑supporting footbed to help support your arch and promote comfortable alignment.",
+      "type": "Support/comfort",
+      "evidence": "https://getwidestep.com/products/widestep-alora-boots, https://pmc.ncbi.nlm.nih.gov/articles/PMC9719983/",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "claim": "Lightweight cushioning designed to help absorb impact and enhance step‑in comfort on hard surfaces.",
+      "type": "Comfort/performance",
+      "evidence": "https://getwidestep.com/products/widestep-alora-boots, https://pubmed.ncbi.nlm.nih.gov/3174411/",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "complianceNotes": "Compliance flags to address before US marketing\n- High‑risk health claims on the product page (aches/‘pain relief’, bunions/plantar fasciitis/back & knee pain, ‘recommended by foot care specialists’, ‘relief within hours’): either substantiate to FTC standards (competent and reliable scientific evidence for the product) or replace with non‑disease, feature‑benefit comfort language.\n- Ensure any ‘expert’ endorsements meet Endorsement Guides (qualifications, independence, and disclosure of material connections) and that any ratings/testimonials reflect typical results with clear context.\n- Align homepage ‘free returns, no questions asked’ with Refund Policy (currently indicates customer‑paid shipping for change‑of‑mind returns). Disclose all return shipping obligations clearly and consistently.\n- If using strikethrough/compare‑at prices or BOGO: maintain bona fide former prices; disclose all conditions clearly (16 CFR 233.4) and avoid hidden fees (e.g., separate P&H on the ‘free’ unit) or ordering flows that obscure total charges.\n\nUS compliance guidance and implications\n- Health‑related claims (aches/‘pain relief,’ bunions, plantar fasciitis, back/knee pain, mobility): FTC Health Products Compliance Guidance expects competent and reliable scientific evidence (often RCTs) to substantiate health/therapeutic claims. Prefer qualified, non‑disease comfort language (e.g., ‘helps,’ ‘designed to,’ ‘may’) tied to features.\n- Endorsements/testimonials (‘Recommended by Foot Care Specialists,’ aggregate ratings, ‘relief within hours’): FTC Endorsement Guides require truthful, typical claims; disclose material connections; don’t overstate expertise; ensure you can substantiate implied efficacy claims conveyed by testimonials or expert endorsements.\n- BOGO/pricing: Guides Against Deceptive Pricing (16 CFR 233.4) require clear disclosure of all terms/conditions up front; don’t inflate base prices or reduce quantity/quality to fund the ‘free’ item; disclose if charges (e.g., shipping/handling) apply to free unit; FTC has enforced against deceptive BOGO structures and hidden fees.\n- Returns claims: Ensure consistency between homepage ‘free returns/no questions asked’ and the Refund Policy that requires customer‑paid shipping for change‑of‑mind returns. Inconsistent or contradictory messaging is a deception risk.\n\nRecommended compliant, benefit‑focused claim phrasing (US)\n- Wider toe box: “Roomy toe box designed to reduce pressure on toes and allow natural toe splay for all‑day comfort.”\n- Cushioning/impact: “Cushioned midsole helps absorb impact on hard surfaces for added comfort during long days.”\n- Supportive insole/fit: “Supportive insole to help support the arch and promote a comfortable, natural stance.”\n- General comfort: “Designed for comfortable wear through the day.”\n- BOGO: “Buy one, get one free—applies to item of equal or lesser value. See offer details for eligibility, exclusions, any shipping/handling on the free item, and return terms.”\n- Returns: “30‑day return window; unworn condition required. For change‑of‑mind returns, customer pays return shipping; defective/wrong items receive free return shipping.”\n- Free shipping: “Free standard shipping; see shipping policy for timelines.”\n\nMarket‑specific notes (US)\n- Avoid unqualified ‘orthopedic’ positioning that implies medical device/therapeutic benefits unless substantiated to FTC standards and cleared for the intended medical context. Prefer ‘supportive/cushioned/roomy’ comfort framing.",
+  "sources": [
+    "https://getwidestep.com/",
+    "https://getwidestep.com/collections/all",
+    "https://getwidestep.com/collections/all-shoes",
+    "https://getwidestep.com/pages/7-reasons",
+    "https://getwidestep.com/pages/about-us",
+    "https://getwidestep.com/policies/refund-policy",
+    "https://getwidestep.com/policies/shipping-policy",
+    "https://getwidestep.com/policies/terms-of-service",
+    "https://getwidestep.com/products/widestep-alora-boots",
+    "https://my.clevelandclinic.org/health/treatments/orthotics",
+    "https://orthoinfo.aaos.org/en/diseases--conditions/bunions/",
+    "https://orthoinfo.aaos.org/en/staying-healthy/athletic-shoes/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11118738/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11904544/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11992996/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12163246/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737013/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7177313/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8696753/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9141443/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9719983/",
+    "https://pubmed.ncbi.nlm.nih.gov/3174411/",
+    "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=4119&context=facpub",
+    "https://www.aafaglobal.org/AAFA_Test/Solutions_Pages/U.S._Labeling_Resources.aspx",
+    "https://www.aafp.org/pubs/afp/issues/2001/0201/p467.html",
+    "https://www.aetrex.com/blogs/aetrex-blog/wide-toe-box-shoes-bunions?srsltid=AfmBOorWkvcCTnBhBnQMh7FCjZjS2XttEUdmzaZDtTWT7sYKNgT7NaVb",
+    "https://www.amazon.com/widestep-brand-shoes-women/s?k=widestep+brand+shoes+for+women",
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-233",
+    "https://www.fda.gov/media/90652/download",
+    "https://www.footcaremd.org/foot-and-ankle-conditions/toes/bunions",
+    "https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews",
+    "https://www.ftc.gov/business-guidance/blog/2014/10/first-ftc-rosca-case-challenges-bogus-bogo-free-claims",
+    "https://www.ftc.gov/business-guidance/blog/2015/03/when-bogo-no-go",
+    "https://www.ftc.gov/business-guidance/resources/complying-made-usa-standard",
+    "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+    "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
+    "https://www.ftc.gov/legal-library/browse/rules/deceptive-pricing",
+    "https://www.ftc.gov/legal-library/browse/rules/leather-guides",
+    "https://www.ftc.gov/news-events/news/press-releases/2022/12/ftc-announces-new-business-guidance-marketers-sellers-health-products",
+    "https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling",
+    "https://www.ftc.gov/news-events/topics/truth-advertising/advertisement-endorsements",
+    "https://www.ftc.gov/news-events/topics/truth-advertising/green-guides",
+    "https://www.ftc.gov/news-events/topics/truth-advertising/health-claims",
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/Health-Products-Compliance-Guidance.pdf",
+    "https://www.health.harvard.edu/staying-healthy/the-right-shoe-for-walking-and-running",
+    "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/walking-shoe/img-20307328",
+    "https://www.mdpi.com/1648-9144/60/12/2066",
+    "https://www.mdpi.com/2075-4663/13/9/323",
+    "https://www.nhs.uk/conditions/bunions/",
+    "https://www.researchgate.net/publication/329116662_The_Effectiveness_of_Different_Insole_Material_in_Plantar_Pressure_Reduction_a_Pilot_Study",
+    "https://www.researchgate.net/publication/380329420_Toe_Box_Shape_of_Running_Shoes_Affects_In-Shoe_Foot_Displacement_and_Deformation_A_Randomized_Crossover_Study"
+  ],
+  "moduleVersion": "unavailable",
+  "angleAvatarSynthesis": {
+    "combinations": [
+      {
+        "rank": 1,
+        "subject": {
+          "source": "existing",
+          "description": "A dedicated teacher in her late 30s, she spends 8-10 hours a day on her feet and is driven by a need for reliable, all-day comfort that doesn't sacrifice professionalism. She's problem-aware, actively seeking solutions for foot fatigue and pain from her current boots, and is frustrated by shoes that fail by midday.",
+          "visualDescription": "A woman in her late 30s with a warm, engaging smile stands in a brightly lit classroom. She has shoulder-length brown hair tied in a loose bun and wears a colorful cardigan over a simple top and comfortable trousers. Her posture is upright but she subtly shifts her weight, a sign of foot fatigue.",
+          "painPoints": [
+            "My feet are aching and swollen by the end of the school day.",
+            "I can't find boots that are both professional enough for parent-teacher conferences and comfortable enough for a full day of standing.",
+            "My current 'comfort' shoes have no arch support, and my back is starting to hurt."
+          ],
+          "desires": [
+            "To get through an entire school day without thinking about foot pain once.",
+            "To find a single pair of shoes I can rely on for teaching, errands, and casual weekends.",
+            "To feel energized and focused on my students, not distracted by aching feet."
+          ],
+          "avatarName": "TeacherOnFeet",
+          "ageRange": "35-45",
+          "gender": "Female",
+          "ethnicity": "Caucasian",
+          "physicalFeatures": "She has kind, expressive blue eyes with fine laugh lines at the corners. Her build is average, around 5'6\", with a healthy, active appearance despite her foot issues.",
+          "clothingStyle": "Her style is practical and professional, prioritizing comfort and movement. She favors layered outfits like cardigans or soft blazers over blouses, paired with tailored trousers or dark-wash jeans on casual Fridays.",
+          "hairstyle": "Shoulder-length, light brown hair, often pulled back into a practical but soft ponytail or a loose bun to keep it out of her face while teaching.",
+          "personality": "She is a classic 'Caregiver' archetype: nurturing, patient, and deeply empathetic. Her greatest strength is her ability to connect with her students, but this often comes at the expense of her own needs.",
+          "emotionalTone": "Maintains a generally optimistic and patient emotional state, driven by her passion for teaching. However, she experiences waves of physical exhaustion and frustration that peak at the end of the workday, directly linked to her foot pain.",
+          "accentDeliveryStyle": "Speaks with a clear, patient, and warm Standard American English accent, typical of an educator. Her vocal tone is mid-range and melodic.",
+          "speechPatterns": "Her vocabulary is articulate and accessible, honed by years of explaining concepts to children. She speaks in clear, complete sentences and avoids jargon or slang.",
+          "bodyLanguage": "Her body language is open and expressive, using hand gestures to illustrate points while teaching. She maintains excellent posture but unconsciously shifts her weight from foot to foot when standing for long periods.",
+          "backgroundOccupation": "Full-time elementary school teacher with over 10 years of experience, working in a suburban public school."
+        },
+        "angleTitle": "The 12-Hour Shift Boot: Built for Teachers",
+        "hook": "Stand, teach, and inspire from the first bell to the last, without foot pain slowing you down. This is the boot designed for a teacher's reality.",
+        "rationale": "This angle directly targets the high-value 'TeacherOnFeet' avatar, whose primary pain point is all-day standing comfort. It leverages the use-case narrative of a '12-hour shift' to create strong emotional resonance. By positioning the product's orthopedic sole and wide toe box as the specific solution for educators, it carves out a defensible niche against generic comfort brands.",
+        "emotionalTone": "Empowering and validating",
+        "mediaFit": "VSL",
+        "keyProofs": [
+          "Cushioned/optimized insoles can reduce plantar pressure vs. standard inserts (mechanistic support for comfort on hard floors)."
+        ],
+        "supportingClaims": [
+          "Product/page rating shown"
+        ],
+        "complianceNotes": "Frame as comfort and ergonomic support for long hours of standing. Avoid making specific medical or health claims related to chronic conditions.",
+        "scores": {
+          "conversionPotential": 9.5,
+          "storyStrength": 9.2,
+          "brandAlignment": 9,
+          "believability": 9.4
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://www.weareteachers.com/teacher-shoes/",
+          "https://pubmed.ncbi.nlm.nih.gov/36737812/"
+        ]
+      },
+      {
+        "rank": 2,
+        "subject": {
+          "source": "existing",
+          "description": "A style-conscious professional in her late 30s, she is battling bunion pain but refuses to compromise on a polished, office-appropriate aesthetic. She is solution-aware, knowing wide-width shoes can help, but is deeply skeptical of brands that offer 'wide' sizes that are still narrow.",
+          "visualDescription": "A confident woman in her late 30s sits in a modern, minimalist office, one leg elegantly crossed over the other. She's wearing a tailored navy blazer, a silk shell, and dark-wash jeans, projecting an image of effortless professionalism.",
+          "painPoints": [
+            "My bunions throb after a day in my 'professional' boots.",
+            "I feel embarrassed by the bulky, orthopedic look of shoes that actually fit my wide feet.",
+            "So-called 'wide' shoes from fashion brands still pinch my toes and aren't truly wide where it counts."
+          ],
+          "desires": [
+            "To find a chic, elegant boot that doesn't aggravate my bunions.",
+            "To walk into a meeting feeling confident and pain-free from head to toe.",
+            "To own a pair of shoes that are as stylish as they are comfortable, without any compromise."
+          ],
+          "avatarName": "BunionProfessional",
+          "ageRange": "30-45",
+          "gender": "Female",
+          "ethnicity": "Asian-American",
+          "physicalFeatures": "She has sharp, intelligent dark brown eyes, high cheekbones, and an oval-shaped face. Standing at about 5'5\", she has a slender, athletic build maintained through regular yoga and Pilates.",
+          "clothingStyle": "Her wardrobe is a curated collection of smart-casual, investment pieces from brands like Theory, Vince, and Everlane. She favors tailored blazers, silk blouses, and premium denim or trousers.",
+          "hairstyle": "A sleek, shoulder-length bob, dark black and perfectly straight. Her hair is glossy and healthy, always impeccably styled.",
+          "personality": "Driven, analytical, and highly competent, she embodies the 'Sage' archetype in her professional life, valued for her expertise and strategic thinking.",
+          "emotionalTone": "Her dominant emotional tone is one of controlled professionalism mixed with a persistent, low-grade frustration. She is outwardly confident and composed, but inwardly she feels a sense of resignation and annoyance about her chronic foot pain.",
+          "accentDeliveryStyle": "Speaks with a crisp, articulate General American accent, with a voice in the mid-to-low range that conveys authority and confidence.",
+          "speechPatterns": "She speaks with an educated and precise vocabulary, comfortable with both marketing jargon and clear, direct communication.",
+          "bodyLanguage": "Her posture is impeccable, conveying confidence and control. She uses minimal, precise hand gestures to emphasize her points.",
+          "backgroundOccupation": "A Senior Marketing Manager at a tech company, with 12+ years of experience."
+        },
+        "angleTitle": "Bunion-Friendly, Boardroom-Ready",
+        "hook": "Stop choosing between bunion relief and a promotion-worthy look. Get the boot that does both.",
+        "rationale": "This angle fuses the primary pain of the 'BunionProfessional' avatar (bunion aggravation) with her core psychographic desire for a polished, professional identity. It directly addresses the competitive gap for stylish, truly wide footwear, a space poorly served by competitors who are either 'frumpy' or not wide enough.",
+        "emotionalTone": "Aspirational and empowering",
+        "mediaFit": "Static",
+        "keyProofs": [
+          "Switching to shoes with wide, deep toe boxes relieves pressure on toes in bunion management."
+        ],
+        "supportingClaims": [
+          "APMA guidance for home treatment includes wearing shoes with a wide and deep toe box."
+        ],
+        "complianceNotes": "Use 'bunion-friendly' or 'accommodates bunions.' Avoid any language that implies the product can treat, cure, or reverse the condition.",
+        "scores": {
+          "conversionPotential": 9.2,
+          "storyStrength": 9.5,
+          "brandAlignment": 9.2,
+          "believability": 9
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus",
+          "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/bunions/"
+        ]
+      },
+      {
+        "rank": 3,
+        "subject": {
+          "source": "new",
+          "description": "This woman is a data-driven researcher in her late 40s who has been burned by misleading online ads and 'wide' shoes that weren't. She is in the solution-aware stage but is deeply skeptical, demanding hard proof, measurements, and transparent policies before she will trust a new brand.",
+          "visualDescription": "A woman in her late 40s with glasses perched on her nose sits at a desk cluttered with books and papers, intently studying her computer screen. She has short, salt-and-pepper hair and is dressed in a comfortable but smart cashmere sweater.",
+          "painPoints": [
+            "I've ordered 'wide' shoes online that were just as narrow as regular ones.",
+            "Return policies are a nightmare; I've paid for expensive international shipping to return shoes that didn't fit.",
+            "Brands use vague marketing terms like 'comfort technology' without explaining what it actually is."
+          ],
+          "desires": [
+            "To see a clear, measurable specification for why a shoe is 'wide'.",
+            "To find a brand with a truly hassle-free, risk-free return policy.",
+            "To buy a product based on evidence and transparent claims, not marketing fluff."
+          ],
+          "avatarName": "The Skeptical Researcher",
+          "avatarQuickProfile": {
+            "nickname": "The Skeptical Researcher",
+            "essence": "A highly analytical, risk-averse consumer who has been disappointed by misleading 'wide fit' claims in the past. She trusts data, measurements, and transparent policies over emotional marketing.",
+            "topPains": [
+              "Sizing inconsistency across brands causing time-consuming returns.",
+              "Paying for expensive return shipping, especially for international companies.",
+              "Feeling deceived by marketing claims that don't match the actual product."
+            ],
+            "limitingBeliefs": [
+              "Most 'wide' shoes are just a marketing gimmick.",
+              "Online shoe brands are intentionally deceptive about their return policies.",
+              "True comfort and a decent price are mutually exclusive."
+            ],
+            "languageLines": [
+              "What does 'wider' actually mean? Give me a percentage or a measurement.",
+              "What's the return policy? Is it actually free or is there a catch?",
+              "I'm not paying for return shipping to China."
+            ]
+          },
+          "ageRange": "45-55",
+          "gender": "Female",
+          "ethnicity": "Caucasian",
+          "physicalFeatures": "She has sharp, intelligent green eyes behind rectangular-framed glasses. Her facial features are angular, with a strong jawline and thin lips that are often set in a neutral or slightly skeptical expression.",
+          "clothingStyle": "Her style is functional, minimalist, and built around high-quality, natural fabrics. She prefers a uniform of dark-colored trousers or jeans, simple crewneck sweaters in merino wool or cashmere, and practical leather boots or loafers.",
+          "hairstyle": "A short, practical pixie cut in a salt-and-pepper gray. It's a wash-and-go style that requires no fuss, reflecting her preference for function over form.",
+          "personality": "An embodiment of the 'Sage' archetype, she is driven by a quest for truth and knowledge. Her defining traits are skepticism, analytical thinking, and independence.",
+          "emotionalTone": "Her default emotional state is one of cautious neutrality and intellectual curiosity. She is not easily excited or angered, approaching most situations with a calm, analytical mindset.",
+          "accentDeliveryStyle": "Speaks with a neutral, precise Mid-Atlantic American accent. Her voice is calm and in a lower register, with a very steady, almost monotone delivery that emphasizes her analytical nature.",
+          "speechPatterns": "She speaks in a precise, economical manner, using a sophisticated vocabulary without being pretentious. Her sentences are well-structured and logical, often containing subordinate clauses to add necessary qualifications.",
+          "bodyLanguage": "Her body language is reserved and contained. She uses very few gestures, and when she does, they are small and precise. She has a habit of steepling her fingers when thinking or listening.",
+          "backgroundOccupation": "Works as a freelance medical writer and researcher. She spends most of her day reading scientific papers, analyzing data, and writing detailed reports from her home office."
+        },
+        "angleTitle": "Wide Isn’t a Label. It’s a Measurement.",
+        "hook": "Tired of 'wide' shoes that pinch? Ours are a verifiable 40% wider in the toe box. Here’s the proof.",
+        "rationale": "This angle is surgically designed for the 'Skeptical Researcher' avatar, who is defined by her need for proof and her past negative experiences with vague claims and difficult returns. It directly attacks the competitive weakness where brands don't quantify their width by leading with the product's most specific, measurable feature—the 40% wider toe box.",
+        "emotionalTone": "Factual and confident",
+        "mediaFit": "Carousel",
+        "keyProofs": [
+          "Product/page rating shown",
+          "Returns within 30 days from delivery; no restocking fee; customer pays return shipping for change-of-mind; defective returns free."
+        ],
+        "supportingClaims": [
+          "Wide toe boxes and proper shoe fit are standard first‑line guidance for bunion comfort and prevention of symptom progression."
+        ],
+        "complianceNotes": "Ensure all claims are factually accurate and can be substantiated. The '40% wider' claim must be based on a clear comparison point.",
+        "scores": {
+          "conversionPotential": 8.8,
+          "storyStrength": 9,
+          "brandAlignment": 9.5,
+          "believability": 9.8
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://getwidestep.com/policies/refund-policy",
+          "https://www.mayoclinic.org/diseases-conditions/bunions/symptoms-causes/syc-20354799"
+        ]
+      },
+      {
+        "rank": 4,
+        "subject": {
+          "source": "new",
+          "description": "A registered nurse in her 40s, she works grueling 12-hour shifts and suffers from extreme foot fatigue, plantar fasciitis, and bunion pain. She is problem-aware and desperately seeking a shoe that can provide sneaker-level support and cushioning but in a more professional, non-sneaker silhouette that meets her workplace dress code.",
+          "visualDescription": "A woman in her mid-40s, dressed in blue scrubs, leans against a hospital corridor wall during a brief moment of rest. Her face shows the fatigue of a long shift, with lines of exhaustion around her kind eyes. She is stretching her foot, trying to alleviate the pain.",
+          "painPoints": [
+            "My feet are screaming after a 12-hour shift on these hard hospital floors.",
+            "Sneakers are comfortable, but sometimes I need something that looks a bit more professional but feels just as good.",
+            "My bunions get so inflamed after a long day of walking and standing.",
+            "I've developed plantar fasciitis, and most boots have zero arch support."
+          ],
+          "desires": [
+            "To finish a shift without debilitating foot pain.",
+            "To find a shoe with the support of a high-quality sneaker but the look of a professional boot.",
+            "To get immediate relief for my bunions and arch pain.",
+            "To invest in a durable, reliable shoe that can withstand the demands of my job."
+          ],
+          "avatarName": "The Healthcare Hero",
+          "avatarQuickProfile": {
+            "nickname": "The Healthcare Hero",
+            "essence": "A healthcare professional (e.g., nurse) working long, demanding shifts on her feet. She prioritizes function, support, and durability above all else.",
+            "topPains": [
+              "Extreme foot fatigue and pain after long shifts on hard surfaces.",
+              "Plantar fasciitis and heel pain.",
+              "Bunion aggravation from constant walking.",
+              "Lack of professional, non-sneaker options that offer adequate support."
+            ],
+            "limitingBeliefs": [
+              "Only bulky, ugly clogs or sneakers can be truly comfortable for a 12-hour shift.",
+              "A shoe that looks like a boot can't possibly have enough support."
+            ],
+            "languageLines": [
+              "I'm on my feet for twelve hours straight.",
+              "I need something with good arch support for my plantar fasciitis.",
+              "I need a wide toe box for my bunions."
+            ]
+          },
+          "ageRange": "40-50",
+          "gender": "Female",
+          "ethnicity": "African-American",
+          "physicalFeatures": "She has warm, kind brown eyes that have seen a lot. Her face is round with a beautiful, welcoming smile, though it's often tight with fatigue. She is about 5'7\" with a strong, sturdy build.",
+          "clothingStyle": "Her daily uniform consists of hospital-issued scrubs, typically in a shade of blue or green. She wears a compression sock under her scrub pants.",
+          "hairstyle": "Her hair is dark and coily, pulled back into a neat, secure bun at the nape of her neck to comply with hospital regulations.",
+          "personality": "She is the quintessential 'Caregiver,' selfless and dedicated to the well-being of others. Her strengths are her resilience, compassion, and ability to stay calm under immense pressure.",
+          "emotionalTone": "Her dominant emotional state is a resilient, professional calm, but it's a thin layer over deep-seated physical and emotional fatigue.",
+          "accentDeliveryStyle": "She speaks with a clear, calm, and reassuring voice, a professional habit from dealing with patients. Her accent is a subtle Southern American drawl that becomes more pronounced when she's tired.",
+          "speechPatterns": "She speaks in a clear, direct, and reassuring manner. She is adept at translating complex medical information into easy-to-understand language for patients and their families.",
+          "bodyLanguage": "Her movements are efficient and purposeful, a result of years in a fast-paced environment. Her posture is strong, but she often leans on counters or walls for support when she has a free moment.",
+          "backgroundOccupation": "A Registered Nurse with 20 years of experience, currently working in the Med-Surg unit of a busy city hospital."
+        },
+        "angleTitle": "The Nurse's Secret Weapon for 12-Hour Shifts",
+        "hook": "Sneaker-level support is finally available in a professional boot. Survive your next 12-hour shift without the foot pain.",
+        "rationale": "This angle hyper-targets a high-pain, high-need segment ('Healthcare Hero') identified in the 'Workday Warriors' concept. It uses the specific, resonant language of '12-hour shifts' and addresses the critical need for a professional-looking alternative to sneakers.",
+        "emotionalTone": "Supportive and respectful",
+        "mediaFit": "UGC",
+        "keyProofs": [
+          "Cushioned/optimized insoles can reduce plantar pressure vs. standard inserts (mechanistic support for comfort on hard floors)."
+        ],
+        "supportingClaims": [
+          "Product/page rating shown",
+          "Site social proof claim (other product page)"
+        ],
+        "complianceNotes": "Focus on comfort, support, and durability for long hours on feet. Avoid making claims that the shoes are certified medical equipment.",
+        "scores": {
+          "conversionPotential": 9.4,
+          "storyStrength": 9.1,
+          "brandAlignment": 8.8,
+          "believability": 9.2
+        },
+        "sources": [
+          "https://getwidestep.com/products/widestep-alora-boots",
+          "https://pubmed.ncbi.nlm.nih.gov/36737812/",
+          "https://www.cdc.gov/niosh/bulletin/2014/standing.html"
+        ]
+      }
+    ],
+    "meta": {
+      "taskType": "synthesis",
+      "diversityReport": {
+        "avatarCount": 4,
+        "avatarNames": [
+          "TeacherOnFeet",
+          "BunionProfessional",
+          "The Skeptical Researcher",
+          "The Healthcare Hero"
+        ],
+        "newAvatarCount": 2,
+        "angleTypeCoverage": [
+          "Use-Case-Led",
+          "Pain-Led",
+          "Proof-Led"
+        ],
+        "mediaMix": [
+          "VSL",
+          "Static",
+          "Carousel",
+          "UGC"
+        ]
+      },
+      "scoringWeights": {
+        "conversionPotential": 0.3,
+        "storyStrength": 0.25,
+        "brandAlignment": 0.2,
+        "believability": 0.25
+      },
+      "notes": "Synthesis generated 4 unique Angle x Avatar combinations. All avatars have been fully fleshed out with the required character fields for production-readiness."
+    }
+  },
+  "deepResearchSummarization": {
+    "metadata": {
+      "summarizedAt": "2026-03-12T23:44:17.718861+00:00",
+      "modelUsed": "gemini-2.5-pro",
+      "totalStagesSummarized": 8,
+      "includesSynthesis": true
+    },
+    "productSummary": {
+      "overallAssessment": "WideStep Alora has a strong market opportunity by addressing a well-defined, painful problem for a large, underserved audience of women with wide feet and bunions. Its quantifiable '40% wider toe box' claim is a powerful differentiator in a crowded market. However, significant execution risks, evidenced by poor external reviews regarding returns and customer service, could undermine its market potential if not addressed.",
+      "marketPosition": "The product is positioned as a mid-tier, direct-to-consumer (DTC) specialist in the wide-width comfort boot category. It competes against legacy comfort brands (Naturalizer), premium orthotic brands (Vionic), and style-led DTCs by offering a specific, problem-solving feature (quantified width) combined with an aggressive value proposition (BOGO offers).",
+      "targetAudienceProfile": "The ideal customer is a US woman aged 30-60+, often a professional who spends long hours on her feet (e.g., teacher, nurse) or someone managing foot conditions like bunions. She is problem-aware or solution-aware, actively seeking relief from foot pain caused by narrow shoes. She values health and practicality but still desires a polished, professional look.",
+      "corePainPointsSolved": [
+        "Toe box pinching that causes pain, blisters, and numbness.",
+        "Aggravation of bunions due to tapered shoe designs.",
+        "Foot, knee, and back fatigue resulting from a lack of arch support.",
+        "Heel slippage that occurs when sizing up to accommodate a wider forefoot."
+      ],
+      "uniqueValueProposition": "WideStep Alora provides immediate, measurable relief from toe-crowding pain with a 40% wider anatomical toe box and all-day orthopedic support, delivering a stylish boot that eliminates the compromise between professional appearance and foot health for women with wide feet.",
+      "competitiveAdvantages": [
+        "Quantified Width Claim: The '40% wider toe box' is a specific, measurable feature that stands out against competitors' generic 'wide width' labels, appealing to skeptical consumers.",
+        "Aggressive Value Proposition: Frequent BOGO (Buy One, Get One Free) offers create a strong acquisition incentive, positioning the brand as more accessible than premium competitors.",
+        "Problem-Specific Messaging: The marketing focuses intensely on solving the specific pain of bunions and cramped toes, creating strong resonance with a niche audience that feels ignored by mainstream brands."
+      ],
+      "messagingRecommendations": {
+        "primaryMessage": "Finally, a stylish boot that's actually wide where it matters. Our 40% wider toe box gives your feet the room they need to feel comfortable all day, eliminating the pinch and pain of narrow shoes.",
+        "supportingMessages": [
+          "Engineered with an orthopedic sole to support your posture and cushion every step, perfect for long days on your feet.",
+          "Stop choosing between style and comfort. Our elegant designs are boardroom-ready and bunion-friendly.",
+          "Feel the difference for yourself with our 30-day at-home trial."
+        ],
+        "avoidances": [
+          "Avoid making unsubstantiated medical claims like 'curing' bunions. Use compliant language like 'accommodates bunions' or 'relieves pressure.'",
+          "Avoid vague 'comfort' language. Always tie benefits back to specific features like the wider toe box or orthopedic sole.",
+          "Avoid promising 'free returns' without clearly stating that the customer pays for change-of-mind return shipping to prevent customer dissatisfaction."
+        ]
+      },
+      "goToMarketPriorities": [
+        {
+          "priority": 1,
+          "recommendation": "Lead with Proof and Transparency",
+          "rationale": "Focus marketing on the quantified '40% wider' claim with visual comparisons. This directly addresses the primary market gap and builds trust with a skeptical audience burned by vague 'wide' claims."
+        },
+        {
+          "priority": 2,
+          "recommendation": "Target High-Pain, High-Volume Professions",
+          "rationale": "Develop specific campaigns for 'TeacherOnFeet' and 'Healthcare Hero' avatars. These segments have a clear, daily, and intense need for the solution, making them a high-converting initial target market."
+        },
+        {
+          "priority": 3,
+          "recommendation": "Clarify and Streamline the Return Policy",
+          "rationale": "Negative reviews about returns are the biggest brand risk identified. Aligning homepage messaging with the actual policy and proactively managing expectations is crucial for long-term viability."
+        }
+      ]
+    },
+    "summaries": {
+      "awarenessResearch": {
+        "stageName": "Awareness Research",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The dominant market segment is 'Problem-Aware' (35%), indicating a large audience experiences foot pain but is unaware of wide toe-box boots as the specific solution.",
+          "A significant 'Solution-Aware' segment (25%) is actively searching for terms like 'wide boots' and 'bunion-friendly boots,' representing a high-intent audience ready for product comparisons.",
+          "The Total Addressable Market (TAM) is substantial, estimated at 10.6M - 24.4M US women aged 30+, confirming a large potential customer base.",
+          "WideStep's brand recognition is low compared to established competitors, necessitating a focus on education and differentiation rather than brand recall.",
+          "The market is fragmented with many competitors offering 'wide' options, but few quantify the width, creating a clear opportunity for WideStep's specific '40% wider' claim."
+        ],
+        "insights": {
+          "dominantAwarenessStage": "The prevalence of the 'Problem-Aware' stage requires an educational marketing approach that first connects the audience's pain (sore feet) to the problem (narrow shoes) before introducing the product.",
+          "messagingStrategy": "Messaging must be tiered. For the 'Problem-Aware' stage, lead with empathy and education. For the 'Solution-Aware' stage, focus on differentiating the 40% wider toe box from generic 'wide' competitors."
+        },
+        "actionableRecommendations": [
+          "Create a top-of-funnel content campaign (e.g., blog post, video) titled 'Why Your 'Comfortable' Boots Are Secretly Hurting You' to target the Problem-Aware segment.",
+          "Develop paid search campaigns targeting 'Solution-Aware' keywords like 'bunion-friendly boots,' with ad copy that highlights the '40% wider' differentiator.",
+          "Build a comparison landing page that visually demonstrates the difference in toe box geometry between a standard boot, a generic 'wide' boot, and the WideStep Alora."
+        ]
+      },
+      "competitorResearch": {
+        "stageName": "Competitor Research",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The market is segmented into three tiers: legacy comfort brands (Naturalizer), premium orthotic brands (Vionic), and style-led DTCs.",
+          "A major competitive gap exists in the quantification of 'width.' Most competitors offer 'wide' sizes but rarely specify toe-box geometry, creating an opportunity for the '40% wider' claim.",
+          "Return policies are a key battleground, with brands offering frictionless returns holding a competitive advantage.",
+          "Orthotic narratives, such as APMA acceptance and built-in arch support, are effectively used by brands like Vionic to justify premium pricing."
+        ],
+        "insights": {
+          "competitiveLandscape": "WideStep is positioned as a specialist disruptor in a crowded market, using a specific, quantified feature (40% wider toe box) and an aggressive pricing model (BOGO) to carve out a niche.",
+          "differentiationOpportunities": "The clearest opportunity is to own the message of 'quantified width.' Marketing should emphasize the '40% wider' point and educate consumers on the difference between a truly reshaped forefoot and a standard last that is simply scaled up."
+        },
+        "actionableRecommendations": [
+          "Create marketing assets that visually compare the toe box of the WideStep Alora to the generic tapered shape of standard boots, reinforcing the '40% wider' claim.",
+          "Emphasize the 30-day wear test and risk-free trial in all marketing to compete on trust and transparency.",
+          "Develop messaging that combines the benefit of a wide toe box with an orthopedic sole, positioning the product as a superior solution to both generic comfort brands."
+        ]
+      },
+      "psychographicResearch": {
+        "stageName": "Psychographic Research",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The target audience holds a core belief that 'fashion should fit the body, not the other way around' and feels ignored by mainstream brands.",
+          "They are pragmatic problem-solvers who have tried numerous workarounds (sizing up, stretchers) but are exhausted by the inconsistency and effort.",
+          "Trust is won with proof: they value authentic reviews, expert guidance (podiatrists), and measurable claims over influencer hype.",
+          "The desired transformation is not just physical relief but a shift from 'orthopedic shame' to pride in wearing elegant, foot-healthy boots."
+        ],
+        "insights": {
+          "coreValues": "The audience values health, mobility, reliability, and value-for-money. They are making a rational, health-based decision that must also meet an aesthetic standard.",
+          "emotionalDrivers": "The primary emotional drivers are the desire for relief from pain, validation that their feet aren't 'weird,' and the confidence to move through their day without distraction or shame."
+        },
+        "actionableRecommendations": [
+          "Incorporate the 'corruption' narrative into messaging: 'For years, the shoe industry has told you to squeeze into narrow shoes. We believe shoes should fit your feet.'",
+          "Develop a 'Fit Hub' on the website with a printable sizing guide and visuals that explain the benefit of a foot-shaped design to build trust and reduce returns."
+        ]
+      },
+      "avatarResearch": {
+        "stageName": "Avatar Research",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The 'TeacherOnFeet' avatar represents the largest market opportunity, with 3.2 million US teachers having a clear, daily need for all-day standing comfort.",
+          "The 'BunionProfessional' avatar exhibits high emotional resonance and conversion likelihood due to the acute conflict between bunion pain and the need for a polished appearance.",
+          "A shared frustration across all primary avatars is the false dichotomy between style and comfort in women's footwear.",
+          "Common limiting beliefs, such as 'wide shoes are ugly' or 'boots can't be supportive,' must be addressed directly in marketing."
+        ],
+        "insights": {
+          "primaryAvatars": "The two most potent avatars are 'TeacherOnFeet,' driven by functional need and market size, and 'BunionProfessional,' driven by emotional pain and a willingness to invest in a solution."
+        },
+        "actionableRecommendations": [
+          "Create separate landing pages tailored to the 'TeacherOnFeet' and 'BunionProfessional' avatars, using imagery and language that reflects their specific environments and pain points.",
+          "Use the 'Language Bank' from each avatar profile to write ad copy that mirrors the customer's internal monologue, thereby increasing resonance and connection."
+        ]
+      },
+      "problemPainResearch": {
+        "stageName": "Problem & Pain Research",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The most intense and frequent pain points are 'Toe Box Pinch & Heel Slip,' 'Lack of Arch Support,' and 'Bunion Aggravation.'",
+          "The emotional journey for customers progresses from surface-level annoyance to deep frustration with returns and shame about having 'abnormal' wide feet.",
+          "A core limiting belief is that stylish shoes cannot be truly comfortable, and that truly wide or 'orthopedic' shoes are inherently ugly.",
+          "Customers are highly skeptical of online shoe brands due to past negative experiences with high, often international, return shipping costs.",
+          "The problem is perceived as systemic, with customers blaming shoe manufacturers for prioritizing narrow, fashionable lasts over anatomical correctness."
+        ],
+        "insights": {
+          "primaryPainPoints": "The pain is both physical (pinching, blisters, arch fatigue) and emotional (shame, frustration, feeling ignored). Effective marketing must address both dimensions.",
+          "problemSeverity": "The pain is severe enough to impact work productivity and social activities, with a high intensity score (7-8/10), indicating strong motivation to find a solution."
+        },
+        "actionableRecommendations": [
+          "Use 'problem-agitation' copy that validates the customer's experience, employing their own language like 'toe pinch,' 'heel slip,' and 'bunion pain.'",
+          "Create visual marketing that directly counters the 'orthopedic = ugly' belief by showcasing the Alora boot in stylish, professional, and social settings."
+        ]
+      },
+      "solutionNarrativeResearch": {
+        "stageName": "Solution Narrative Research",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The unique mechanism can be branded as the 'WideStep 40% WideToe + OrthoAlign System,' combining the two core features into a single, compelling solution.",
+          "The proof stack is strong on third-party scientific support for the *principles* of the design (e.g., wide toe boxes are good for bunions) but lacks product-specific clinical data.",
+          "The primary villain is the 'Fashion-first tapered last' used by mainstream shoe brands, creating a clear and relatable conflict for the narrative.",
+          "The return policy creates friction by requiring customer-paid shipping for non-defective returns, which contradicts some marketing claims and is a source of negative reviews."
+        ],
+        "insights": {
+          "narrativeApproach": "The most effective narrative is one of 'liberation' from the 'prison' of narrow shoes, enabled by a scientifically-aligned design. The '40% wider' claim is the hero of this story.",
+          "benefitCommunication": "Benefits should be communicated on a timeline, starting with the 'immediate relief from toe squeeze' that can be felt within the first 24 hours."
+        },
+        "actionableRecommendations": [
+          "Brand and consistently use the 'WideStep 40% WideToe + OrthoAlign System' in all marketing materials to create a memorable and unique mechanism.",
+          "Strengthen the proof stack by actively soliciting and featuring positive video and text testimonials on the product page to counterbalance negative external reviews."
+        ]
+      },
+      "ingredientClaimsResearch": {
+        "stageName": "Ingredient Claims Research",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The core claim of a 'wide toe box (40% wider)' is scientifically supported by studies demonstrating that wider toe boxes reduce forefoot pressure.",
+          "The 'Arch/Orthotic support' claim is also well-supported by research indicating that proper support can lower peak pressure and improve distribution.",
+          "The product page contains high-risk health claims (e.g., 'pain relief,' 'recommended by foot care specialists') that require substantiation to meet FTC standards.",
+          "A critical inconsistency exists between the homepage's 'free returns' promise and the official policy stating customers pay for change-of-mind return shipping, posing a significant compliance risk."
+        ],
+        "insights": {
+          "keyIngredients": "The combination of a wide toe box and arch support forms a powerful, evidence-backed 'one-two punch' for delivering comfort and promoting foot health.",
+          "claimStrength": "The structural and material claims (width, support, cushioning) are strong and defensible, while the health and therapeutic claims are weak and risky without product-specific clinical trials."
+        },
+        "actionableRecommendations": [
+          "Conduct an immediate compliance review to replace high-risk medical claims with compliant, benefit-focused language (e.g., 'Roomy toe box designed to reduce pressure').",
+          "Align all website messaging regarding the return policy to clearly and consistently state the customer's responsibility for return shipping costs on non-defective items."
+        ]
+      },
+      "angleAvatarSynthesis": {
+        "stageName": "Angle × Avatar Synthesis",
+        "executionStatus": "completed",
+        "keyFindings": [
+          "The 'TeacherOnFeet' avatar paired with a '12-Hour Shift Boot' angle is the highest-potential combination, scoring 9.5 for conversion potential due to market size and intense daily pain.",
+          "The 'BunionProfessional' avatar responds strongly to a 'Bunion-Friendly, Boardroom-Ready' angle, addressing the core conflict between professional aesthetics and comfort.",
+          "A newly synthesized 'Skeptical Researcher' avatar requires a proof-led angle ('Wide Isn't a Label. It's a Measurement.') that leads with the quantifiable '40% wider' claim to overcome high skepticism.",
+          "Risk-reversal angles are critical for converting pragmatic, risk-averse avatars who have been burned by online shoe purchases."
+        ],
+        "insights": {
+          "topCombinations": "The most powerful combinations pair a specific, high-pain use case (teaching, nursing) with a benefit-driven angle that promises endurance and relief ('12-Hour Shift Boot,' 'Nurse's Secret Weapon').",
+          "strategicPatterns": "A key pattern is the need to match the angle type to the avatar's awareness stage: educational angles for unaware, use-case angles for problem-aware, and proof-led angles for solution-aware/skeptical avatars."
+        },
+        "actionableRecommendations": [
+          "Develop three initial campaign flights based on the top-ranked combinations: 'The 12-Hour Shift Boot' for teachers, 'Bunion-Friendly, Boardroom-Ready' for professionals, and 'Wide Isn’t a Label' for skeptical researchers.",
+          "Create detailed creative briefs for each of the fleshed-out avatars to ensure ad copy, imagery, and tone are perfectly aligned with the target persona."
+        ]
+      }
+    }
+  }
+}
